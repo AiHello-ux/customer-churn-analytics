@@ -17,24 +17,54 @@ Subscribers with higher price sensitivity, short tenure, or rotating/seasonal vi
 - **Antenna Subscription Benchmarks (via 2026 Streaming Media / Antenna State of Subscriptions):** Tracks weighted-average Premium SVOD churn and specialty/sports SVOD churn rates (`https://www.antenna.live/insights/antenna-q325-state-of-subscriptions-report-specialty-svod`).
 
 ---
+# Day 3 — Smallest Useful Test & Customer Requirements
 
-## 3. Published Churn Benchmarks & Requirement Mapping
-
-| Benchmark / Data Signal | Real Metric / Finding | Source | Retention Implication & Requirement |
-| :--- | :--- | :--- | :--- |
-| **Price-Hike Sensitivity** | **61%** of consumers say they would cancel their favorite service if monthly prices increased by **$5** | Deloitte (2026) | Offer lower-cost / ad-supported tier alternatives or transparent short-term incentives instead of forcing a full-price jump |
-| **6-Month Churn & Resubscription ("Churn & Return")** | **41%** canceled an SVOD in the last 6 months; **22%** of churners returned to the same service (rising to **27%** in 6-month win-back tracking) | Deloitte (2026) | Users often leave temporarily and come back—support low-friction pauses/win-backs with clear terms rather than locking users in |
-| **Gen Z Churn Cohort** | **57%** of Gen Zs canceled an SVOD service in the last six months (highest among tracked cohorts) | Deloitte Digital Media Monitor (Fall 2026) | Design flexible, non-punitive pause/plan options that fit short-attention, multi-app viewing habits |
-| **Weighted-Average Premium SVOD Churn** | **4.6%** weighted-average churn across major Premium SVOD services | Antenna / 2026 Streaming Read | Keep retention triggers targeted to high-risk segments so broad discounts don't erode margin across steady subscribers |
-| **Specialty / Sports SVOD Churn** | Specialty SVOD churn around **6.6%**; Sports SVOD churn at **5.1%** (fluctuating seasonally with live events) | Antenna | Align retention prompts with content/season cycles rather than treating every subscriber identically |
-| **Tenure, Contract & Streaming Add-Ons** | Dataset (`n = 7,043`) tracks `tenure`, `Contract`, `MonthlyCharges`, `StreamingTV`, `StreamingMovies`, and `Churn` | IBM / Kaggle Telco Churn | Use tenure, plan price/type, and streaming service flags as baseline features in the MVP churn/incentive model |
+- **Phase:** Discover (Day 3 — Wed, 02 Dec 2026)
+- **Milestone:** Problem & customer requirements identified
+- **Evidence Type:** Published 2026 streaming churn benchmarks + real churn dataset baseline (rapid Day 3 test prior to live user validation)
 
 ---
 
-## 4. Identified Problem & Customer Requirements (For Day 4 Design)
+## 1. Core Assumption Tested
+People cancel streaming apps for different reasons—some feel it's too expensive, while others just finished their favorite show or have a busy month. Giving everyone the exact same generic discount doesn't work. Matching the right offer to the right reason—and being honest about when billing restarts—keeps more users without annoying them.
 
-1. **Signal-Driven Offer Selection:** Match retention actions (e.g., plan downgrade/ad-tier option, pause/win-back path, or loyalty perk) to user risk signals and churn drivers rather than showing a generic offer to every user.
-2. **Transparent Terms & Zero Dark Patterns:** State exact pricing, billing/pause dates, and renewal behavior upfront, and keep cancellation accessible without manipulative loops.
-3. **Win-Back & Pause Readiness:** Account for users who cancel and return (~22%–27% within 6 months) by preserving preferences/watchlists cleanly when they step away.
-4. **Margin & Eligibility Guardrails:** Enforce clear eligibility and cooldown rules (informed by tenure and plan tier) so incentives retain at-risk users without giving away unnecessary discounts.
-5. **Next Step (Day 4 — Product Design Initiated):** Translate these four requirements into the MVP decision/scoring rules and screen flow.
+---
+
+## 2. Real Data & Benchmark Sources
+- **IBM Telco Customer Churn Dataset (7,043 rows, 21 columns on Kaggle / IBM Sample Data Sets):** Real customer churn dataset containing `tenure`, `Contract`, `MonthlyCharges`, `TotalCharges`, `PaymentMethod`, `StreamingTV`, `StreamingMovies`, and `Churn` (`https://www.kaggle.com/datasets/blastchar/telco-customer-churn`). *(Used as a real-world churn baseline because private Netflix/OTT watch logs are not public.)*
+- **Deloitte 2026 Digital Media Trends:** Tracks SVOD cancellation rates, resubscription rates, and price-hike sensitivity (`https://www.deloitte.com/us/en/insights/industry/technology/digital-media-trends-consumption-habits-survey/digital-media-monitor-dashboard.html`).
+- **Antenna Subscription Benchmarks:** Tracks weighted-average Premium SVOD churn and specialty/sports SVOD churn (`https://www.antenna.live/insights/antenna-q325-state-of-subscriptions-report-specialty-svod`).
+
+---
+
+## 3. Published Churn Benchmarks & What They Mean for Us
+
+| Real Finding | Source | What This Means for Our App |
+| :--- | :--- | :--- |
+| **61%** of users say they would cancel if their favorite streaming app raised prices by **$5/month** | Deloitte (2026) | Price-sensitive users need a cheaper plan option or temporary discount, not a feature pitch |
+| **41%** canceled a streaming app in the last 6 months, and **22%–27%** came back later | Deloitte (2026) | Many users aren't quitting forever—offering a temporary pause is much smarter than forcing a hard cancel |
+| **57%** of Gen Z users canceled a streaming app in the last 6 months | Deloitte (Fall 2026) | Younger users hop between apps constantly, so flexible plans and easy pauses matter most |
+| **4.6%** monthly churn across major streaming services (**5.1%–6.6%** for sports/specialty) | Antenna | Most users stay fine on their own—our algorithm should only fire offers for high-risk users so the company doesn't lose money |
+| **7,043 real customer records** show short tenure and month-to-month plans churn the fastest | IBM / Kaggle Telco Churn | Our MVP algorithm can use **how long a user has been subscribed**, **their plan price**, and **usage activity** to spot churn risk early |
+
+---
+
+## 4. The Problem & Customer Requirements (Plain English)
+
+### The Core Problem
+Streaming apps lose subscribers because they treat every canceling user the same. A user leaving because of **money** needs a cheaper option, while a user leaving because they **ran out of shows or got busy** just needs a break. On top of that, tricky "hidden auto-renew" offers make users lose trust and never come back.
+
+### What Customers Actually Need (Our 4 MVP Requirements)
+1. **The Right Offer for the Right Reason:**
+   - If the user is **price-sensitive** $\rightarrow$ offer a cheaper plan (like a mobile/ad-supported tier) or a short discount.
+   - If the user is **busy or finished their show** $\rightarrow$ offer a 1-month pause so they don't lose their watchlist.
+   - If the user is **loyal and active** $\rightarrow$ give a small thank-you perk (like early access or an extra screen) before they ever think of leaving.
+2. **100% Honest Terms (No Tricks):**
+   - Clearly show **when the discount/pause ends** and **exact next billing price** upfront. Never hide the "Confirm Cancel" button behind confusing screens.
+3. **Save Their Watchlist & Profile:**
+   - Since ~25% of canceled users eventually return, pausing or leaving shouldn't wipe their recommendations or saved shows.
+4. **Protect the Company from Abuse:**
+   - Don't let brand-new users repeatedly cancel every month just to farm free discounts (e.g., require at least 3 months of membership or limit discounts to once every 6 months).
+
+### Next Step (Day 4 — Product Design)
+Use these 4 rules to design our simple recommendation logic and sketch the cancellation/offer screens tomorrow.
