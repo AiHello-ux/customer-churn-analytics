@@ -7,25 +7,6 @@
 ---
 
 ## 1. Core Assumption Tested
-Subscribers with higher price sensitivity, short tenure, or rotating/seasonal viewing habits face distinct churn risks—so retention incentives should be targeted to those specific signals and backed by transparent terms rather than applied as one-size-fits-all offers.
-
----
-
-## 2. Real Data & Benchmark Sources
-- **IBM Telco Customer Churn Dataset (7,043 rows, 21 columns on Kaggle / IBM Sample Data Sets):** Real customer churn dataset containing `tenure`, `Contract`, `MonthlyCharges`, `TotalCharges`, `PaymentMethod`, `StreamingTV`, `StreamingMovies`, and `Churn`—useful as a concrete schema/baseline for testing tenure, pricing, and streaming add-on behavior (`https://www.kaggle.com/datasets/blastchar/telco-customer-churn`). *(Note: Telecom/bundle dataset used as a real-world churn proxy because proprietary SVOD watch logs are not public.)*
-- **Deloitte 2026 Digital Media Trends / Streaming Portfolio Research:** Tracks SVOD cancellation rates, return/resubscription rates, price-hike sensitivity, and ad-supported/bundle behavior (`https://www.deloitte.com/us/en/insights/industry/technology/digital-media-trends-consumption-habits-survey/digital-media-monitor-dashboard.html` and `https://www.deloitte.com/us/en/about/press-room/deloitte-survey-digital-media-trends-consumption-habits.html`).
-- **Antenna Subscription Benchmarks (via 2026 Streaming Media / Antenna State of Subscriptions):** Tracks weighted-average Premium SVOD churn and specialty/sports SVOD churn rates (`https://www.antenna.live/insights/antenna-q325-state-of-subscriptions-report-specialty-svod`).
-
----
-# Day 3 — Smallest Useful Test & Customer Requirements
-
-- **Phase:** Discover (Day 3 — Wed, 02 Dec 2026)
-- **Milestone:** Problem & customer requirements identified
-- **Evidence Type:** Published 2026 streaming churn benchmarks + real churn dataset baseline (rapid Day 3 test prior to live user validation)
-
----
-
-## 1. Core Assumption Tested
 People cancel streaming apps for different reasons—some feel it's too expensive, while others just finished their favorite show or have a busy month. Giving everyone the exact same generic discount doesn't work. Matching the right offer to the right reason—and being honest about when billing restarts—keeps more users without annoying them.
 
 ---
