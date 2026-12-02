@@ -11,7 +11,7 @@
 ---
 
 ## Problem Statement
-
+Subscription platforms struggle not only to **predict which users are about to churn**, but also to identify **which at-risk or churned users are actually worth incentivizing to retain or win back**—especially when **42% of canceled streaming subscribers already churn and return cyclically within 12 months** (Antenna 2025). Without distinguishing persuadable subscribers from cyclic or low-ROI churners, retention teams either lose savable customers or waste expensive offers on users who would leave regardless or return on their own.
 
 ---
 
