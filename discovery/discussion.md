@@ -48,17 +48,8 @@ Our product offering is a **targeted retention & incentive decision engine** tha
 4. **Retention / Growth Analyst Reviewing Churn & Offer Performance:**
    - An analyst inspects churn risk drivers, filters out involuntary/abuse cases, tests incentive assignment rules on synthetic/sample subscriber records, and evaluates **net retained revenue** (saved revenue minus incentive cost)[cite: 3, 4, 5].
 
----
 
-## 3. Team Composition
-- **Data & Churn Modeling Lead:** Prepares synthetic/sample subscriber churn data, defines churn-risk signals (inactivity, engagement drops, tenure, billing status), and builds the scoring/decision logic[cite: 4].
-- **Product & Requirements Lead:** Owns customer/business requirements, `Yes` vs. `No` retention rules, offer-to-reason mapping, and anti-dark-pattern guardrails[cite: 3, 4].
-- **Backend & API Engineer:** Builds the retention scoring/offer-selection service, eligibility/cooldown checks, and simulation endpoints.
-- **Frontend / Demo & QA Lead:** Builds the interactive MVP UI (churn simulator, cancel/offer screen preview, and retention metrics view) and validates edge cases and test scenarios.
-
----
-
-## 4. Current Status + Release Plan
+## 3. Current Status + Release Plan
 
 ### Current Status (Day 4 — 03 Dec 2026)
 - Completed **Day 3** problem/customer requirements and churn benchmark synthesis (`Yes` vs. `No` retention logic, churn drivers, and offer mapping)[cite: 3, 4, 5].
@@ -71,7 +62,7 @@ Our product offering is a **targeted retention & incentive decision engine** tha
 
 ---
 
-## 5. Agenda / Points of Discussion
+## 4. Agenda / Points of Discussion
 1. **Confirming `Yes` vs. `No` Rules:** Which exact conditions trigger a retention offer (`Yes`), which trigger billing recovery instead of discounts, and when we say `No` (e.g., repeat promo abusers or low-ROI cases)[cite: 3, 4, 5]?
 2. **Offer Catalog for the MVP:** Which 3–4 concrete incentives will we support in code/UI first (e.g., plan downgrade, temporary pause, loyalty perk, payment-retry prompt)[cite: 3, 4]?
 3. **Data & Scoring Inputs:** What columns/features will our MVP model or rule engine take as input (tenure, plan tier, monthly price, recent watch hours/days inactive, payment status)[cite: 4]?
