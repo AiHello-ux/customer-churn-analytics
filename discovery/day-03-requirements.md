@@ -1,51 +1,55 @@
 # Day 3 — Smallest Useful Test & Customer Requirements
 
 - **Phase:** Discover (Day 3 — Wed, 02 Dec 2026)
-- **Milestone:** Problem & customer requirements identified
-- **Evidence Type:** Published 2026 streaming churn benchmarks + real churn dataset baseline (rapid Day 3 test prior to live user validation)
+- **Milestone:** Problem & customer requirements identified (B2B retention decision engine for streaming monetization/data teams)
+- **Evidence Type:** Netflix FY2025 Form 10-K filings + primary 2025–2026 streaming & payment benchmarks (Antenna, Deloitte, Recurly, Recurflux, SearchLab, Churnkey, Churn.io)
 
 ---
 
 ## 1. Core Assumption Tested
-People cancel streaming apps for different reasons—some feel it's too expensive, while others just finished their favorite show or have a busy month. Giving everyone the exact same generic discount doesn't work. Matching the right offer to the right reason—and being honest about when billing restarts—keeps more users without annoying them.
+Streaming subscribers leave for different reasons—some leave over price hikes or cheaper rival bundles, some finish a single show or get busy, and others simply hit an expired card. Offering every user the exact same discount wastes money on payment failures and repeat promo-chasers. A B2B decision engine that detects pre-churn triggers and matches the right action to each root cause—with transparent billing terms—retains more paying subscribers while protecting margins.
 
 ---
 
-## 2. Real Data & Benchmark Sources
-- **IBM Telco Customer Churn Dataset (7,043 rows, 21 columns on Kaggle / IBM Sample Data Sets):** Real customer churn dataset containing `tenure`, `Contract`, `MonthlyCharges`, `TotalCharges`, `PaymentMethod`, `StreamingTV`, `StreamingMovies`, and `Churn` (`https://www.kaggle.com/datasets/blastchar/telco-customer-churn`). *(Used as a real-world churn baseline because private Netflix/OTT watch logs are not public.)*
-- **Deloitte 2026 Digital Media Trends:** Tracks SVOD cancellation rates, resubscription rates, and price-hike sensitivity (`https://www.deloitte.com/us/en/insights/industry/technology/digital-media-trends-consumption-habits-survey/digital-media-monitor-dashboard.html`).
-- **Antenna Subscription Benchmarks:** Tracks weighted-average Premium SVOD churn and specialty/sports SVOD churn (`https://www.antenna.live/insights/antenna-q325-state-of-subscriptions-report-specialty-svod`).
+## 2. Original Primary Data & Benchmark Sources
+*(All benchmarks below trace directly to primary filings and industry panels rather than Kaggle proxy datasets.)*
+
+- **Netflix FY2025 Form 10-K & Earnings Filings:** Audited financials (**$45,183.04M** FY2025 revenue, **29.49%** operating margin, **301.63M** Q4 2024 / **325M+** Q4 2025 ending subs, and regional ARM; [PublicNow 10-K](https://www.publicnow.com/view/4986B968A6E41A2D1103C648142FF1C7793811F5) | [TradingView 10-K](https://www.tradingview.com/news/tradingview:8c23d840ec8fa:0-netflix-inc-sec-10-k-report/)).
+- **Antenna Subscription Benchmarks:** U.S. monthly Netflix churn (**1.8%–2.5%**), **55%** 12-month standalone survival vs. **59%** Disney+/Hulu/Max bundle, **50%** 12-month Netflix win-back, and **4.6%** category monthly churn ([2025 Year in Review PDF](https://cdn.prod.website-files.com/6756b521db09e280168a4cf3/699da4453c52c6c16fba9a45_Antenna%20x%20State%20of%20Subscriptions%20-%20Premium%20SVOD%202025%20Year%20in%20Review.pdf) | [A Whole New Netflix](https://www.antenna.live/insights/a-whole-new-netflix) | [Q3'25 Specialty SVOD](https://www.antenna.live/insights/antenna-q325-state-of-subscriptions-report-specialty-svod)).
+- **Deloitte Digital Media Trends:** Tracks consumer price-hike cancel thresholds and discovery friction ([Deloitte Survey](https://www.deloitte.com/us/en/about/press-room/deloitte-survey-digital-media-trends-consumption-habits.html) | [Digital Media Monitor](https://www.deloitte.com/us/en/insights/industry/technology/digital-media-trends-consumption-habits-survey/digital-media-monitor-dashboard.html)).
+- **Recurly & Recurflux Payment Benchmarks:** Digital media involuntary billing churn (**30%–38%** share), **3.0%/month** media payment failure rate, and **22% → 55%–61%** recovery benchmarks ([Recurly](https://recurly.com/research/churn-rate-benchmarks/) | [Recurflux](https://recurflux.com/resources/churn-benchmark)).
+- **SearchLab, Churnkey & Churn.io Retention Studies:** Tracks serial churners (**23%**), single-title exits (**26%**), Gen Z/millennial churn (**50%+**), and pause-to-return rates (**3 in 4**) ([SearchLab](https://searchlab.nl/en/statistics/customer-retention-statistics-2026) | [Churnkey](https://churnkey.co/blog/churn-rates-for-streaming-services) | [Churn.io](https://www.churn.io/blog/state-of-subscription-fatigue-churn)).
 
 ---
 
 ## 3. Published Churn Benchmarks & What They Mean for Us
 
-| Real Finding | Source | What This Means for Our App |
+| Real Finding | Primary Source | What This Means for Our B2B Engine |
 | :--- | :--- | :--- |
-| **61%** of users say they would cancel if their favorite streaming app raised prices by **$5/month** | Deloitte (2026) | Price-sensitive users need a cheaper plan option or temporary discount, not a feature pitch |
-| **41%** canceled a streaming app in the last 6 months, and **22%–27%** came back later | Deloitte (2026) | Many users aren't quitting forever—offering a temporary pause is much smarter than forcing a hard cancel |
-| **57%** of Gen Z users canceled a streaming app in the last 6 months | Deloitte (Fall 2026) | Younger users hop between apps constantly, so flexible plans and easy pauses matter most |
-| **4.6%** monthly churn across major streaming services (**5.1%–6.6%** for sports/specialty) | Antenna | Most users stay fine on their own—our algorithm should only fire offers for high-risk users so the company doesn't lose money |
-| **7,043 real customer records** show short tenure and month-to-month plans churn the fastest | IBM / Kaggle Telco Churn | Our MVP algorithm can use **how long a user has been subscribed**, **their plan price**, and **usage activity** to spot churn risk early |
+| **61%** of U.S. consumers say they would cancel their favorite streaming app if prices rose by **$5/month** | [Deloitte](https://www.deloitte.com/us/en/about/press-room/deloitte-survey-digital-media-trends-consumption-habits.html) | Price-sensitive users need an **$8.99** ad-tier downgrade or a sensitivity-sized discount, not generic messaging |
+| **50%** of canceled U.S. Netflix subscribers resubscribe within 12 months (**42%** by Month 6); **41%** of U.S. consumers canceled a service in 6 months (**22%** returned) | [Antenna 2025 PDF](https://cdn.prod.website-files.com/6756b521db09e280168a4cf3/699da4453c52c6c16fba9a45_Antenna%20x%20State%20of%20Subscriptions%20-%20Premium%20SVOD%202025%20Year%20in%20Review.pdf) · [SearchLab](https://searchlab.nl/en/statistics/customer-retention-statistics-2026) | Many exits are rotational—a frictionless pause (**75%** return rate via [Churn.io](https://www.churn.io/blog/state-of-subscription-fatigue-churn)) protects long-term return without wasting discounts |
+| **50%+** streaming churn among Gen Z & millennials; **23%** of U.S. streamers cancel 3+ services in 2 years; **26%** quit after one title | [SearchLab](https://searchlab.nl/en/statistics/customer-retention-statistics-2026) · [Churnkey](https://churnkey.co/blog/churn-rates-for-streaming-services) | Younger and single-show viewers hop between platforms—protect against promo farming with tenure/cooldown rules |
+| Netflix U.S. monthly churn averages **1.8%–2.5%** (**2.0%** normalized May 2025) vs. **4.6%** U.S. Premium SVOD category average (**5.1%–6.6%** specialty) | [Antenna — Whole New Netflix](https://www.antenna.live/insights/a-whole-new-netflix) · [Antenna Q3'25](https://www.antenna.live/insights/antenna-q325-state-of-subscriptions-report-specialty-svod) | Most subscribers stay on their own—our algorithm must compute one automated score so offers fire only on high-value voluntary risk |
+| **3.0%/mo** payment failures (**30%–38%** involuntary churn share); **22%** median 30-day recovery vs. **55%–61%** top quartile | [Recurflux](https://recurflux.com/resources/churn-benchmark) · [Recurly](https://recurly.com/research/churn-rate-benchmarks/) | Failed payments and disabled auto-pay are **not** voluntary churn—route them to automated billing recovery with **$0** promo discount |
 
 ---
 
-## 4. The Problem & Customer Requirements (Plain English)
+## 4. The Problem & Product Requirements (Plain English)
 
-### The Core Problem
-Streaming apps lose subscribers because they treat every canceling user the same. A user leaving because of **money** needs a cheaper option, while a user leaving because they **ran out of shows or got busy** just needs a break. On top of that, tricky "hidden auto-renew" offers make users lose trust and never come back.
+### The Core Problem (B2B Perspective)
+Streaming platforms lose margin when their retention workflows treat every at-risk subscriber identically. A price-sensitive subscriber needs a cheaper tier or targeted discount, a seasonal viewer finishing one show just needs a clean pause without losing their watchlist, and an expired-card failure needs automated payment recovery—not a discount.
 
-### What Customers Actually Need (Our 4 MVP Requirements)
-1. **The Right Offer for the Right Reason:**
-   - If the user is **price-sensitive** $\rightarrow$ offer a cheaper plan (like a mobile/ad-supported tier) or a short discount.
-   - If the user is **busy or finished their show** $\rightarrow$ offer a 1-month pause so they don't lose their watchlist.
-   - If the user is **loyal and active** $\rightarrow$ give a small thank-you perk (like early access or an extra screen) before they ever think of leaving.
-2. **100% Honest Terms (No Tricks):**
-   - Clearly show **when the discount/pause ends** and **exact next billing price** upfront. Never hide the "Confirm Cancel" button behind confusing screens.
+### What Streaming Platforms & Their Subscribers Need (4 MVP Requirements)
+1. **Match the Action to the Pre-Churn Trigger:**
+   - If the trigger is **price sensitivity or a cheaper rival bundle** $\rightarrow$ offer a switch to the **$8.99** ad-supported tier or a sensitivity-sized discount.
+   - If the trigger is **finishing a show or a busy month** $\rightarrow$ offer a frictionless pause (no discount) while preserving their watchlist.
+   - If the trigger is **a lapsed card or disabled auto-pay** $\rightarrow$ run automated payment retries and a 1-click card update link (`$0` discount).
+2. **100% Honest Terms (No Hidden Traps):**
+   - Clearly show **when any discount or pause ends** and the **exact next billing price** upfront. Never hide the "Confirm Cancel" button behind confusing screens.
 3. **Save Their Watchlist & Profile:**
-   - Since ~25% of canceled users eventually return, pausing or leaving shouldn't wipe their recommendations or saved shows.
-4. **Protect the Company from Abuse:**
-   - Don't let brand-new users repeatedly cancel every month just to farm free discounts (e.g., require at least 3 months of membership or limit discounts to once every 6 months).
+   - Since **50%** of U.S. Netflix cancelers return within 12 months ([Antenna 2025 PDF](https://cdn.prod.website-files.com/6756b521db09e280168a4cf3/699da4453c52c6c16fba9a45_Antenna%20x%20State%20of%20Subscriptions%20-%20Premium%20SVOD%202025%20Year%20in%20Review.pdf)), pausing or canceling must preserve recommendations and watchlists.
+4. **Protect the Platform from Promo Abuse:**
+   - Block brand-new or serial churners (**>= 3** cancels in 2 years or **< 3 months** tenure) from receiving promotional discounts.
 
-### Next Step (Day 4 — Product Design)
-Use these 4 rules to design our simple recommendation logic and sketch the cancellation/offer screens tomorrow.
+### Next Step (Day 4 — Retention Scoring & Offer Architecture)
+Translate these findings into an automated **0–100 Retention Priority Score**, **As-Is vs. Target economics**, **competitive price/content rules**, and **visual offer routing** in [day-04-requirements.md](./day-04-requirements.md).
