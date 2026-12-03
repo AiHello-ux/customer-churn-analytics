@@ -9,6 +9,10 @@
 ## 1. Do You Want to Retain a Customer? (`Yes` vs. `No` — Quantitative Rule)
 
 **Short answer: No—not every customer.**
+
+![Yes vs. No Quantitative Rule & Exclusion Gates](../assets/gifs/d4-01-yes-no-exclusion-gates.gif)
+*Visual 1 — Why Blanket Retention Fails & How the 0–100 Score Splits Yes vs. No ([30fps MP4](../assets/videos/d4-01-yes-no-exclusion-gates.mp4))*
+
 At **325M+** ending paid subscribers ([Netflix FY2025 Form 10-K via PublicNow](https://www.publicnow.com/view/4986B968A6E41A2D1103C648142FF1C7793811F5)) and **6.27M–7.83M** gross exits/month (modeled at **2.0%–2.5%** monthly churn on **313.31M** FY2025 avg base; [Antenna](https://www.antenna.live/insights/a-whole-new-netflix)), you cannot review customers manually or hand discounts to everyone:
 - **Billing failures are not voluntary cancellations:** **30%–38%** of digital media churn is involuntary payment failure ([Recurly Benchmarks](https://recurly.com/research/churn-rate-benchmarks/)), with **3.0%/month** media card failure rates ([Recurflux](https://recurflux.com/resources/churn-benchmark)). Giving discounts here wastes margin when payment retries recover **55%–61%** ([Recurflux](https://recurflux.com/resources/churn-benchmark) | [Recurly](https://recurly.com/research/churn-rate-benchmarks/)).
 - **Half of U.S. Netflix cancelers return naturally:** **50%** of canceled U.S. Netflix subscribers resubscribe within 12 months (**42%** by Month 6) ([Antenna 2025 Year in Review](https://cdn.prod.website-files.com/6756b521db09e280168a4cf3/699da4453c52c6c16fba9a45_Antenna%20x%20State%20of%20Subscriptions%20-%20Premium%20SVOD%202025%20Year%20in%20Review.pdf)), and **23%–33%** of U.S. streamers are serial churners canceling 3+ services in 2 years ([Churnkey](https://churnkey.co/blog/churn-rates-for-streaming-services) | [NextTV / Antenna](https://www.nexttv.com/news/yikes-33-of-premium-svod-subscribers-are-serial-churners-antenna-says)).
@@ -24,6 +28,9 @@ To compare any two customers automatically, every eligible subscriber receives a
 ## 2. Why and How to Decide: Pre-Churn Triggers, Competition & Single Score
 
 Decisions must fire **before** churn occurs. Instead of labeling past "voluntary vs. involuntary churn," the engine evaluates **pre-churn triggers**, engagement, competition, and price sensitivity, then collapses them into **one automated number**.
+
+![Pre-Churn Score Engine, Triggers, Competition & Sensitivity](../assets/gifs/d4-02-score-triggers-competition.gif)
+*Visual 2 — Exclusion Gates, Pre-Churn Triggers, Competition & Price Sensitivity into One 0–100 Score ([30fps MP4](../assets/videos/d4-02-score-triggers-competition.mp4))*
 
 ### Step A — Pre-Score Exclusion Gates (Run Prior to Scoring)
 1. **Billing-Risk Gate (`NO` to Discounts):** Triggered when a user disables auto-pay, has an expiring card, or hits a soft payment decline prior to renewal. Routed strictly to payment recovery, not promos.
@@ -43,6 +50,9 @@ Decisions must fire **before** churn occurs. Instead of labeling past "voluntary
 
 ## 3. How Many to Retain & Economic Prioritization (Lever 1 vs. Lever 2)
 
+![Lever 1 Volume vs. Lever 2 Cost Guardrail Economics](../assets/gifs/d4-03-lever1-vs-lever2-economics.gif)
+*Visual 3 — As-Is Exposure vs. -100 bps Profit Upside & Fixed-Cost Leverage ([30fps MP4](../assets/videos/d4-03-lever1-vs-lever2-economics.mp4))*
+
 ### Retention Economics: As-Is vs. Target (FY2025 Global Base: 313.31M Avg / 325M Ending Subs)
 - **As-Is Baseline:** At **2.0%–2.5%** monthly churn ([Antenna](https://www.antenna.live/insights/a-whole-new-netflix)), Netflix loses **6.27M–7.83M** gross subscribers/month, exposing **$75.3M–$94.1M/month** (**$903.7M–$1,129.6M/year** exit ARR run-rate) at **$12.02** implied global ARM ([Netflix FY2025 Form 10-K](https://www.publicnow.com/view/4986B968A6E41A2D1103C648142FF1C7793811F5)).
 - **Target Scenario (`-100 bps` Churn Reduction):**
@@ -58,6 +68,9 @@ Decisions must fire **before** churn occurs. Instead of labeling past "voluntary
 ## 4. What Action to Take (`Yes` Offers vs. `No` / Non-Discount Flows)
 
 All headings below state **exactly what happens** in plain language—and clearly separate active **`Yes` Retention Offers** from **`No` (Do Not Discount)** paths:
+
+![Plain-Language Retention Offer, Nudge, Recovery & Pause Routing](../assets/gifs/d4-04-plain-offer-routing.gif)
+*Visual 4 — Plain-Language Offer, $0 Content Nudge, Billing Recovery & Pause Routing ([30fps MP4](../assets/videos/d4-04-plain-offer-routing.mp4))*
 
 ```mermaid
 flowchart LR

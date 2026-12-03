@@ -5,6 +5,10 @@
 ---
 
 ## 1. B2B Product & Target Customer
+
+![B2B Decision Engine Overview](assets/gifs/rm-01-b2b-engine-overview.gif)
+*Visual 1 — B2B Workflow Automation & Target Buyer Overview ([30fps MP4](assets/videos/rm-01-b2b-engine-overview.mp4))*
+
 - **Business Model:** **B2B SaaS / Workflow Automation** (similar to enterprise IT/analytics platforms like ServiceNow that sell automation and decision engines to businesses, not directly to end consumers).
 - **Target Customer:** **Product Monetization, Growth, and Data Science teams at SVOD streaming platforms** (anchored on Netflix as the primary market case study).
 - **Core Problem:** Streaming platforms face tens of millions of annual exits, yet **50% of canceled U.S. Netflix subscribers resubscribe within 12 months** ([Antenna 2025 Year in Review](https://cdn.prod.website-files.com/6756b521db09e280168a4cf3/699da4453c52c6c16fba9a45_Antenna%20x%20State%20of%20Subscriptions%20-%20Premium%20SVOD%202025%20Year%20in%20Review.pdf)), and **30%–38% of digital media churn is involuntary payment failure** ([Recurly Benchmarks](https://recurly.com/research/churn-rate-benchmarks/)). Without an automated pre-churn scoring engine, platforms waste discounts on users who have card issues or would return on their own, while losing high-value, savable subscribers to price shocks and rival bundles.
@@ -24,6 +28,10 @@
 ## 3. Market Size & As-Is vs. Target Retention Economics
 
 ### Market Scale (Netflix Primary Benchmark)
+
+![FY2025 Market Scale, Regional ARPU & Churn Benchmarks](assets/gifs/rm-02-market-scale-and-levers.gif)
+*Visual 2 — FY2025 Market Scale, Regional ARM Spread & Monthly Churn vs. SVOD Avg ([30fps MP4](assets/videos/rm-02-market-scale-and-levers.mp4))*
+
 - **Paid Subscriber Base:** **325M+** ending paid memberships in Q4 2025 (up from **301.63M** in Q4 2024; **313.31M** FY2025 midpoint average) ([Netflix FY2025 Form 10-K via PublicNow](https://www.publicnow.com/view/4986B968A6E41A2D1103C648142FF1C7793811F5) | [SQ Magazine](https://sqmagazine.co.uk/netflix-statistics/)).
 - **FY2025 Revenue & Margins:** **$45,183.04M** (~$45.18B) total revenue (**$3,765.25M/mo** avg MRR), **$13,326.60M** operating income (**29.49%** margin), **$23.28B** cost of revenues, **$5.28B** tech & G&A overhead, and **$3,301.31M** Sales & Marketing (7.3% of revenue) ([Netflix FY2025 Form 10-K via PublicNow](https://www.publicnow.com/view/4986B968A6E41A2D1103C648142FF1C7793811F5) | [TradingView 10-K](https://www.tradingview.com/news/tradingview:8c23d840ec8fa:0-netflix-inc-sec-10-k-report/) | [Moomoo 10-K](https://www.moomoo.com/news/notice/306355513/netflix-10-k-fy2025-annual-report)).
 - **Regional ARPU (FY2024 Audited ARM):** Global **$11.70/mo** (FY2025 implied **$12.02/mo**); UCAN **$17.20/mo** (2.35x APAC), EMEA **$10.96/mo**, LATAM **$8.01/mo**, APAC **$7.31/mo** ([Netflix Form 10-K](https://www.publicnow.com/view/4986B968A6E41A2D1103C648142FF1C7793811F5) | [SQ Magazine](https://sqmagazine.co.uk/netflix-statistics/)).
@@ -52,6 +60,9 @@ When optimizing retention economics, a platform can pull two distinct levers:
 ## 4. Quantified & Visual User Journeys (Frame-by-Frame)
 
 The four core journeys below show quantified segment shares from primary industry tracking (note: **payment failure is treated as billing recovery, not true voluntary churn**):
+
+![Frame-by-Frame Quantified User Journeys](assets/gifs/rm-03-quantified-user-journeys.gif)
+*Visual 3 — Frame-by-Frame Quantified User Journeys ([30fps MP4](assets/videos/rm-03-quantified-user-journeys.mp4))*
 
 ```mermaid
 flowchart LR
@@ -91,6 +102,9 @@ flowchart LR
 
 Full scoring logic, pre-churn triggers, competition factors, and plain-language offer rules are specified in [day-04-requirements.md](./discovery/day-04-requirements.md).
 
+![Automated Decision Architecture & 6 Primary Evidence Sources](assets/gifs/rm-04-automated-decision-architecture.gif)
+*Visual 4 — Automated Decision Pipeline & Primary Evidence Audit for Sections 5–6 ([30fps MP4](assets/videos/rm-04-automated-decision-architecture.mp4))*
+
 ```mermaid
 flowchart TD
     S["Pre-Churn Trigger Detected (Prior to Renewal/Cancel)"] --> G1{"Billing / Card Failure Trigger?"}
@@ -121,6 +135,9 @@ flowchart TD
 ---
 
 ## 7. High-Level Current Status & Release Plan
+
+![Team Ownership & 3-Phase Release Plan](assets/gifs/rm-05-team-status-release-plan.gif)
+*Visual 5 — Parallel Team Tracks (Section 2) & 3-Phase Release Plan (Section 7) ([30fps MP4](assets/videos/rm-05-team-status-release-plan.mp4))*
 
 **Current Parallel Focus:**
 - **Research Track (Melvin & Sarang):** Primary-source benchmarking, competitive price/content delta analysis, and calibrating the 0–100 scoring model and As-Is vs. Target unit economics.
