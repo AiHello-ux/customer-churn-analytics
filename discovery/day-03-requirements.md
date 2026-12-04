@@ -1,55 +1,38 @@
-# Day 3 — Smallest Useful Test & Customer Requirements
+# Day 3 — Smallest Useful Test & Customer Requirements (India & Asia-Pacific)
 
 - **Phase:** Discover (Day 3 — Wed, 02 Dec 2026)
-- **Milestone:** Problem & customer requirements identified (B2B retention decision engine for streaming monetization/data teams)
-- **Evidence Type:** Netflix FY2025 Form 10-K filings + primary 2025–2026 streaming & payment benchmarks (Antenna, Deloitte, Recurly, Recurflux, SearchLab, Churnkey, Churn.io)
+- **Milestone:** Problem & customer requirements identified (B2B retention decision engine for Indian & Asia-Pacific streaming teams)
+- **Evidence Type:** Netflix India RoC / MCA filings + verified India & APAC streaming/payment sources (Ormax Media 2025, RBI e-Mandate / NPCI UPI AutoPay, Razorpay, Deloitte India, StartupTalky, Media Partners Asia)
 
 ---
 
 ## 1. Core Assumption Tested
-Streaming subscribers leave for different reasons—some leave over price hikes or cheaper rival bundles, some finish a single show or get busy, and others simply hit an expired card. Offering every user the exact same discount wastes money on payment failures and repeat promo-chasers. A B2B decision engine that detects pre-churn triggers and matches the right action to each root cause—with transparent billing terms—retains more paying subscribers while protecting margins.
+Indian and Asia-Pacific streaming subscribers leave for different reasons—price competition from local/bundled OTT apps, short-term event viewing inside months 1–3, or RBI card e-mandate / UPI AutoPay billing failures. Giving every subscriber the same discount wastes revenue on payment glitches and repeat promo-chasers. A B2B decision engine that detects pre-churn triggers and matches the right INR or UPI recovery action saves more active subscribers while protecting net margin.
 
 ---
 
-## 2. Original Primary Data & Benchmark Sources
-*(All benchmarks below trace directly to primary filings and industry panels rather than Kaggle proxy datasets.)*
+## 2. Primary India & APAC Data Sources
+*(All benchmarks trace directly to statutory filings, regulators, and regional market tracking rather than Kaggle proxy datasets.)*
 
-- **Netflix FY2025 Form 10-K & Earnings Filings:** Audited financials (**$45,183.04M** FY2025 revenue, **29.49%** operating margin, **301.63M** Q4 2024 / **325M+** Q4 2025 ending subs, and regional ARM; [PublicNow 10-K](https://www.publicnow.com/view/4986B968A6E41A2D1103C648142FF1C7793811F5) | [TradingView 10-K](https://www.tradingview.com/news/tradingview:8c23d840ec8fa:0-netflix-inc-sec-10-k-report/)).
-- **Antenna Subscription Benchmarks:** U.S. monthly Netflix churn (**1.8%–2.5%**), **55%** 12-month standalone survival vs. **59%** Disney+/Hulu/Max bundle, **50%** 12-month Netflix win-back, and **4.6%** category monthly churn ([2025 Year in Review PDF](https://cdn.prod.website-files.com/6756b521db09e280168a4cf3/699da4453c52c6c16fba9a45_Antenna%20x%20State%20of%20Subscriptions%20-%20Premium%20SVOD%202025%20Year%20in%20Review.pdf) | [A Whole New Netflix](https://www.antenna.live/insights/a-whole-new-netflix) | [Q3'25 Specialty SVOD](https://www.antenna.live/insights/antenna-q325-state-of-subscriptions-report-specialty-svod)).
-- **Deloitte Digital Media Trends:** Tracks consumer price-hike cancel thresholds and discovery friction ([Deloitte Survey](https://www.deloitte.com/us/en/about/press-room/deloitte-survey-digital-media-trends-consumption-habits.html) | [Digital Media Monitor](https://www.deloitte.com/us/en/insights/industry/technology/digital-media-trends-consumption-habits-survey/digital-media-monitor-dashboard.html)).
-- **Recurly & Recurflux Payment Benchmarks:** Digital media involuntary billing churn (**30%–38%** share), **3.0%/month** media payment failure rate, and **22% → 55%–61%** recovery benchmarks ([Recurly](https://recurly.com/research/churn-rate-benchmarks/) | [Recurflux](https://recurflux.com/resources/churn-benchmark)).
-- **SearchLab, Churnkey & Churn.io Retention Studies:** Tracks serial churners (**23%**), single-title exits (**26%**), Gen Z/millennial churn (**50%+**), and pause-to-return rates (**3 in 4**) ([SearchLab](https://searchlab.nl/en/statistics/customer-retention-statistics-2026) | [Churnkey](https://churnkey.co/blog/churn-rates-for-streaming-services) | [Churn.io](https://www.churn.io/blog/state-of-subscription-fatigue-churn)).
+- **Netflix India RoC / MCA Filings:** Operating revenue **₹3,769 crore** in FY25 (**+32% YoY** from ₹2,845.7 Cr in FY24), total income **₹3,842 Cr**, net profit **₹85 Cr** (**+63% YoY**), and **15M–16M+ paid subscribers** ([Indian Startup News](https://indianstartupnews.com/news/american-ott-giant-netflixs-indian-arm-reports-63-rise-in-net-profit-to-rs-85-crore-in-fy25-10596959) | [StartupTalky](https://startuptalky.com/news/netflix-india-revenue-profit-increase/) | [Economic Times](https://economictimes.indiatimes.com/industry/media/entertainment/netflix-india-sees-double-digit-growth-in-revenue-profit-for-fy24/articleshow/114860216.cms?from=mdr)).
+- **Ormax Media India OTT 2025:** **148.2M active paid OTT subscriptions** across **601.2M digital video viewers**, plus **129.2M Connected TV (CTV) active users (+85% YoY)** ([Economic Times](https://economictimes.indiatimes.com/industry/media/entertainment/india-has-601-million-ott-users-and-148-million-active-paid-subscriptions-reveals-ormaxs-research-report/articleshow/123918016.cms?from=mdr) | [IBEF](https://www.ibef.org/news/india-has-601-million-over-the-top-ott-users-and-148-million-active-paid-subscriptions-reveals-ormax-s-research-report)).
+- **RBI e-Mandate & NPCI UPI AutoPay (Razorpay):** Mandatory **24-hour pre-debit alert** and **₹15,000 AFA limit** caused **20%–30%+ recurring card failure spikes**, while **NPCI UPI AutoPay** achieves **<1% technical declines** ([RBI Circular](https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=12722) | [Razorpay](https://razorpay.com/blog/upi-autopay-vs-card-e-mandates/)).
+- **Media Partners Asia (MPA) & ContentAsia APAC:** Asia-Pacific contributed **30% of Netflix global net additions**; local programming powers **65%** of Netflix India acquisitions; India leads APAC video growth at **26%** ahead of China (**23%**), Japan (**15%**), Australia (**11%**), South Korea (**9%**), and Indonesia (**5%**); JioStar reaches **250M paid subs (65% telco-bundled)** ([ContentAsia](https://www.contentasia.tv/news/netflixs-stellar-year-local-programming-commitment-pays-significant-video-industry-growth) | [MPA JioStar](https://www.media-partners-asia.com/insights/jiostar%3A-velocity-impact) | [MPA SEA](https://www.media-partners-asia.com/insights/streaming-in-southeast-asia%3A-strong-growth-and-deeper-engagement)).
+- **Deloitte India & StartupTalky Churn Studies:** High early exit concentration inside **months 1–3** and mobile price elasticity ([Livemint / Deloitte](https://www.livemint.com/industry/media/indian-ott-market-to-touch-13-15-bn-in-10-years-deloitte-11645515343481.html) | [StartupTalky](https://startuptalky.com/why-most-ott-subscribers-quit-before-the-3-month-mark/)).
 
 ---
 
-## 3. Published Churn Benchmarks & What They Mean for Us
+## 3. Published Benchmarks & Product Impact
 
 | Real Finding | Primary Source | What This Means for Our B2B Engine |
 | :--- | :--- | :--- |
-| **61%** of U.S. consumers say they would cancel their favorite streaming app if prices rose by **$5/month** | [Deloitte](https://www.deloitte.com/us/en/about/press-room/deloitte-survey-digital-media-trends-consumption-habits.html) | Price-sensitive users need an **$8.99** ad-tier downgrade or a sensitivity-sized discount, not generic messaging |
-| **50%** of canceled U.S. Netflix subscribers resubscribe within 12 months (**42%** by Month 6); **41%** of U.S. consumers canceled a service in 6 months (**22%** returned) | [Antenna 2025 PDF](https://cdn.prod.website-files.com/6756b521db09e280168a4cf3/699da4453c52c6c16fba9a45_Antenna%20x%20State%20of%20Subscriptions%20-%20Premium%20SVOD%202025%20Year%20in%20Review.pdf) · [SearchLab](https://searchlab.nl/en/statistics/customer-retention-statistics-2026) | Many exits are rotational—a frictionless pause (**75%** return rate via [Churn.io](https://www.churn.io/blog/state-of-subscription-fatigue-churn)) protects long-term return without wasting discounts |
-| **50%+** streaming churn among Gen Z & millennials; **23%** of U.S. streamers cancel 3+ services in 2 years; **26%** quit after one title | [SearchLab](https://searchlab.nl/en/statistics/customer-retention-statistics-2026) · [Churnkey](https://churnkey.co/blog/churn-rates-for-streaming-services) | Younger and single-show viewers hop between platforms—protect against promo farming with tenure/cooldown rules |
-| Netflix U.S. monthly churn averages **1.8%–2.5%** (**2.0%** normalized May 2025) vs. **4.6%** U.S. Premium SVOD category average (**5.1%–6.6%** specialty) | [Antenna — Whole New Netflix](https://www.antenna.live/insights/a-whole-new-netflix) · [Antenna Q3'25](https://www.antenna.live/insights/antenna-q325-state-of-subscriptions-report-specialty-svod) | Most subscribers stay on their own—our algorithm must compute one automated score so offers fire only on high-value voluntary risk |
-| **3.0%/mo** payment failures (**30%–38%** involuntary churn share); **22%** median 30-day recovery vs. **55%–61%** top quartile | [Recurflux](https://recurflux.com/resources/churn-benchmark) · [Recurly](https://recurly.com/research/churn-rate-benchmarks/) | Failed payments and disabled auto-pay are **not** voluntary churn—route them to automated billing recovery with **$0** promo discount |
+| India has **148.2M active paid OTT subscriptions** (`129.2M` CTV `+85% YoY`) | [Ormax / Economic Times](https://economictimes.indiatimes.com/industry/media/entertainment/india-has-601-million-ott-users-and-148-million-active-paid-subscriptions-reveals-ormaxs-research-report/articleshow/123918016.cms?from=mdr) | Shared CTV homes retain longer; mobile-only users need tailored entry plans |
+| Card e-mandate declines spiked **20%–30%+** under RBI rules vs. **<1%** UPI tech declines | [Razorpay](https://razorpay.com/blog/upi-autopay-vs-card-e-mandates/) | Route card/UPI mandate fails to WhatsApp pre-debit alert + UPI AutoPay retry at **₹0** discount |
+| High OTT exits inside **1–3 months** around marquee cricket/premieres | [StartupTalky](https://startuptalky.com/why-most-ott-subscribers-quit-before-the-3-month-mark/) | Block cash discounts inside `<3 months` tenure; offer a 30-day pause or Jio/Airtel bundle |
+| Competitors price at **₹149/3-mo–₹1,499/yr** (JioHotstar) & **₹299/mo** (Prime/ZEE5) | [FoneArena](https://www.fonearena.com/blog/446175/jiohotstar-jiocinema-disney-plus-hotstar-merger.html) · [Subspace](https://subspace.money/subscriptions) | Route price-sensitive `₹499/₹649` members to **₹199 Basic** or **₹149 Mobile** |
+| Local programming powers **65%** of Indian sign-ups & **>40%** engagement | [ContentAsia / MPA](https://www.contentasia.tv/news/netflixs-stellar-year-local-programming-commitment-pays-significant-video-industry-growth) | Score `40–64` members get matched Hindi & regional releases at **₹0** offer cost |
 
 ---
 
-## 4. The Problem & Product Requirements (Plain English)
-
-### The Core Problem (B2B Perspective)
-Streaming platforms lose margin when their retention workflows treat every at-risk subscriber identically. A price-sensitive subscriber needs a cheaper tier or targeted discount, a seasonal viewer finishing one show just needs a clean pause without losing their watchlist, and an expired-card failure needs automated payment recovery—not a discount.
-
-### What Streaming Platforms & Their Subscribers Need (4 MVP Requirements)
-1. **Match the Action to the Pre-Churn Trigger:**
-   - If the trigger is **price sensitivity or a cheaper rival bundle** $\rightarrow$ offer a switch to the **$8.99** ad-supported tier or a sensitivity-sized discount.
-   - If the trigger is **finishing a show or a busy month** $\rightarrow$ offer a frictionless pause (no discount) while preserving their watchlist.
-   - If the trigger is **a lapsed card or disabled auto-pay** $\rightarrow$ run automated payment retries and a 1-click card update link (`$0` discount).
-2. **100% Honest Terms (No Hidden Traps):**
-   - Clearly show **when any discount or pause ends** and the **exact next billing price** upfront. Never hide the "Confirm Cancel" button behind confusing screens.
-3. **Save Their Watchlist & Profile:**
-   - Since **50%** of U.S. Netflix cancelers return within 12 months ([Antenna 2025 PDF](https://cdn.prod.website-files.com/6756b521db09e280168a4cf3/699da4453c52c6c16fba9a45_Antenna%20x%20State%20of%20Subscriptions%20-%20Premium%20SVOD%202025%20Year%20in%20Review.pdf)), pausing or canceling must preserve recommendations and watchlists.
-4. **Protect the Platform from Promo Abuse:**
-   - Block brand-new or serial churners (**>= 3** cancels in 2 years or **< 3 months** tenure) from receiving promotional discounts.
-
-### Next Step (Day 4 — Retention Scoring & Offer Architecture)
-Translate these findings into an automated **0–100 Retention Priority Score**, **As-Is vs. Target economics**, **competitive price/content rules**, and **visual offer routing** in [day-04-requirements.md](./day-04-requirements.md).
+## 4. Next Step (Day 4 — Scoring & Plain-Language Routing)
+Translate these findings into an automated **0–100 Retention Score**, INR exposure vs. target math (`₹3,769 Cr` FY25 RoC base), and plain-language actions in [day-04-requirements.md](./day-04-requirements.md).
