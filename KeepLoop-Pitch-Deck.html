@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KeepLoop — Pitch Deck</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --slide-bg: #ffffff;
+      --surface: #f8fafc;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --dim: #64748b;
+
+      --brand: #dc2626;
+      --brand-soft: #fef2f2;
+      --blue: #2563eb;
+      --blue-soft: #eff6ff;
+      --green: #059669;
+      --green-soft: #ecfdf5;
+      --amber: #d97706;
+      --amber-soft: #fffbeb;
+      --purple: #7c3aed;
+      --purple-soft: #f5f3ff;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .deck-app {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 20px 16px;
+      gap: 10px;
+    }
+
+    /* Top Presenter Bar */
+    .controls-bar {
+      width: 100%;
+      max-width: 1160px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 8px 14px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+    }
+
+    .brand-mini {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13.5px;
+      font-weight: 700;
+    }
+
+    .logo-pill {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      background: var(--brand);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 14px;
+    }
+
+    .nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn {
+      padding: 6px 12px;
+      border-radius: 7px;
+      border: 1px solid #cbd5e1;
+      background: #ffffff;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn:hover:not(:disabled) { background: var(--surface); }
+    .btn:disabled { opacity: 0.4; cursor: not-allowed; }
+    .btn.active { background: var(--blue-soft); border-color: #93c5fd; color: var(--blue); }
+    .btn-primary { background: var(--text); color: #fff; border-color: var(--text); }
+
+    .slide-counter {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      padding: 0 6px;
+    }
+
+    /* Slide Stage */
+    .stage {
+      width: 100%;
+      max-width: 1160px;
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .slide {
+      display: none;
+      width: 100%;
+      min-height: 580px;
+      background: var(--slide-bg);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+      padding: 34px 44px 28px;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .slide.active { display: flex; }
+
+    .slide-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--brand);
+    }
+
+    .slide-num-pill {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--dim);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: 46px;
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      font-weight: 800;
+    }
+
+    h2 {
+      margin: 4px 0 6px;
+      font-size: 30px;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      font-weight: 800;
+    }
+
+    .subline {
+      margin: 0;
+      font-size: 17px;
+      line-height: 1.5;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+
+    /* Slide 1 Hero */
+    .hero-center {
+      padding: 18px 0 8px;
+    }
+
+    .hero-pill-row {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr auto 1fr;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .hero-step {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .hero-step strong { font-size: 16px; }
+    .hero-step span { font-size: 13.5px; color: var(--muted); }
+
+    .arrow {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--dim);
+      text-align: center;
+    }
+
+    /* Cards */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .card h3 {
+      margin: 2px 0 0;
+      font-size: 16.5px;
+      font-weight: 700;
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--muted);
+    }
+
+    .badge {
+      align-self: flex-start;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+    }
+
+    .b-red { background: var(--brand-soft); color: var(--brand); }
+    .b-blue { background: var(--blue-soft); color: var(--blue); }
+    .b-green { background: var(--green-soft); color: var(--green); }
+    .b-amber { background: var(--amber-soft); color: var(--amber); }
+    .b-purple { background: var(--purple-soft); color: var(--purple); }
+
+    /* Slide 2 Driver Stats */
+    .driver-stat {
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+      margin: 4px 0 2px;
+    }
+
+    .mini-split-bar {
+      display: flex;
+      height: 8px;
+      border-radius: 999px;
+      overflow: hidden;
+      background: #e2e8f0;
+      margin: 4px 0 2px;
+    }
+
+    .target-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      background: var(--blue-soft);
+      border: 1px solid #bfdbfe;
+      border-radius: 12px;
+      padding: 13px 18px;
+      font-size: 13.5px;
+    }
+
+    .target-strip strong { color: var(--blue); }
+
+    .problem-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 4px;
+    }
+
+    .problem-item {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 11px 14px;
+    }
+
+    .problem-item strong { display: block; font-size: 14px; margin-bottom: 2px; }
+    .problem-item span { font-size: 13px; color: var(--muted); }
+
+    /* Slide 3 Simple Solution Flow */
+    .solution-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .sol-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .sol-num {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 16px;
+      color: #fff;
+    }
+
+    .sol-card h3 { margin: 0; font-size: 17px; }
+    .sol-card p { margin: 0; font-size: 14px; color: var(--muted); line-height: 1.5; }
+
+    .promise-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      background: #0f172a;
+      color: #f8fafc;
+      border-radius: 12px;
+      padding: 16px 22px;
+      text-align: center;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    /* Slide 4 User Journey */
+    .journey-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .journey-card h3 { margin: 0; font-size: 16px; }
+
+    .j-step {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+
+    .j-step-label {
+      display: block;
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--dim);
+      margin-bottom: 2px;
+    }
+
+    .j-step span { font-size: 13px; color: var(--text); font-weight: 500; }
+
+    .j-outcome {
+      margin-top: auto;
+      background: var(--green-soft);
+      border: 1px solid #a7f3d0;
+      color: #065f46;
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    /* Slide 5 Market & Revenue */
+    .big-metric {
+      font-size: 40px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+      margin: 4px 0;
+    }
+
+    .highlight-panel {
+      background: var(--green-soft);
+      border: 1.5px solid #86efac;
+      border-radius: 14px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .market-panel {
+      background: var(--blue-soft);
+      border: 1.5px solid #bfdbfe;
+      border-radius: 14px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .stat-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(15, 23, 42, 0.1);
+      font-size: 14px;
+    }
+
+    /* Slide 6 Team & Status */
+    .status-banner {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .status-box {
+      padding: 16px 18px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .status-done { background: var(--green-soft); border-color: #86efac; }
+    .status-wip { background: var(--amber-soft); border-color: #fcd34d; }
+    .status-next { background: var(--blue-soft); border-color: #93c5fd; }
+
+    .status-box strong { font-size: 15px; }
+    .status-box span { font-size: 13px; color: var(--muted); }
+
+    .footer-line {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: var(--dim);
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Notes & Dots */
+    .notes-panel {
+      width: 100%;
+      max-width: 1160px;
+      background: #0f172a;
+      color: #e2e8f0;
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 12.5px;
+    }
+
+    .notes-panel strong { color: #93c5fd; margin-right: 6px; }
+    .hidden { display: none !important; }
+
+    .dots { display: flex; gap: 7px; align-items: center; }
+
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      border: none;
+      background: #cbd5e1;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .dot.active { width: 24px; background: var(--brand); }
+
+    @media (max-width: 940px) {
+      .slide { padding: 22px; min-height: auto; }
+      .grid-2, .grid-3, .grid-4, .hero-pill-row, .solution-grid, .promise-strip, .status-banner {
+        grid-template-columns: 1fr;
+      }
+      .arrow { display: none; }
+      h1 { font-size: 32px; }
+      h2 { font-size: 24px; }
+    }
+
+    @media print {
+      body { background: #fff; }
+      .controls-bar, .notes-panel, .dots { display: none !important; }
+      .deck-app { padding: 0; }
+      .stage { max-width: none; display: block; }
+      .slide {
+        display: flex !important;
+        box-shadow: none;
+        border: 1px solid #ddd;
+        margin-bottom: 16px;
+        page-break-after: always;
+        min-height: 92vh;
+      }
+      .slide:last-child { page-break-after: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="deck-app">
+    <div class="controls-bar">
+      <div class="brand-mini">
+        <div class="logo-pill">K</div>
+        <span>KeepLoop</span>
+      </div>
+
+      <div class="dots" id="slide-dots" aria-label="Slide selector"></div>
+
+      <div class="nav-controls">
+        <button id="btn-prev" class="btn" type="button">← Prev</button>
+        <span class="slide-counter" id="slide-counter">1 / 7</span>
+        <button id="btn-next" class="btn" type="button">Next →</button>
+        <button id="btn-notes" class="btn" type="button">Notes (N)</button>
+        <button id="btn-fullscreen" class="btn" type="button">Fullscreen</button>
+      </div>
+    </div>
+
+    <main class="stage">
+      <!-- SLIDE 1: WHAT WE ARE OFFERING (4-5 WORD SENTENCE) -->
+      <section class="slide active" data-note="Start with our core promise in 5 words: Keep streaming subscribers from canceling. Explain it simply from the OTT platform and viewer point of view.">
+        <div class="slide-top">
+          <span class="eyebrow">What We Are Offering</span>
+          <span class="slide-num-pill">1 / 7</span>
+        </div>
+
+        <div class="hero-center">
+          <h1>Retain subscribers without wasting discounts.</h1>
+          <p class="subline">
+            <strong>KeepLoop</strong> is a B2B SaaS retention platform for OTT companies.
+          </p>
+        </div>
+
+        <div class="hero-pill-row">
+          <div class="hero-step">
+            <span class="badge b-blue">Step 1</span>
+            <strong>Spot why users may leave</strong>
+            <span>Price, short break, or payment issue</span>
+          </div>
+          <div class="arrow">→</div>
+          <div class="hero-step">
+            <span class="badge b-amber">Step 2</span>
+            <strong>Recommend the right offer</strong>
+            <span>Tailored discounts &amp; plans from user data</span>
+          </div>
+          <div class="arrow">→</div>
+          <div class="hero-step" style="background:var(--green-soft); border-color:#86efac;">
+            <span class="badge b-green">Step 3</span>
+            <strong>Keep them subscribed</strong>
+            <span>Your team reviews and makes the final call</span>
+          </div>
+        </div>
+
+        <div class="footer-line">
+          <span>KeepLoop · B2B SaaS for OTT Platforms</span>
+          <span>India &amp; Asia-Pacific Focus</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 2: PROBLEM BEING ADDRESSED & TARGET CUSTOMER SEGMENT -->
+      <section class="slide" data-note="Show the 3 churn drivers visually using modeled 10,000-account India/APAC stats: only 3.2% actually need a discount (96.8% do not), 67.6% of cancellers watched 3 or fewer titles in 30 days, and 23.7% of exits are payment failures. Note honestly that these percentages come from our 10,000-account calibrated India/APAC model.">
+        <div class="slide-top">
+          <span class="eyebrow">Product Offering · Problem &amp; Target Customer</span>
+          <span class="slide-num-pill">2 / 7</span>
+        </div>
+
+        <div>
+          <h2>No Need to Give Discounts to Everyone</h2>
+          <p class="subline">Only <strong>3.2%</strong> of subscribers actually need a discount — giving coupons to everyone wastes money on the other <strong>96.8%</strong>.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <span class="badge b-amber">1 · Price Pressure</span>
+            <div class="driver-stat" style="color:var(--amber);">3.2%</div>
+            <div class="mini-split-bar" title="3.2% need discount vs 96.8% no discount">
+              <div style="width:6%; background:var(--amber);"></div>
+              <div style="width:94%; background:#cbd5e1;"></div>
+            </div>
+            <h3>Only ~3 in 100 Need a Discount</h3>
+            <p>46.9% feel price pressure, yet 96.8% are better served by a right-fit plan, pause, or fix.</p>
+          </div>
+
+          <div class="card">
+            <span class="badge b-purple">2 · Short-Stay Exits</span>
+            <div class="driver-stat" style="color:var(--purple);">67.6%</div>
+            <div class="mini-split-bar" title="67.6% watched 3 or fewer titles">
+              <div style="width:67.6%; background:var(--purple);"></div>
+              <div style="width:32.4%; background:#cbd5e1;"></div>
+            </div>
+            <h3>Left After Watching Their Liked Show</h3>
+            <p>67.6% watched &le;3 titles in 30 days (2.7&times; higher churn under 3 months)—they don't need a discount.</p>
+          </div>
+
+          <div class="card">
+            <span class="badge b-red">3 · Card / UPI Failures</span>
+            <div class="driver-stat" style="color:var(--brand);">23.7%</div>
+            <div class="mini-split-bar" title="23.7% involuntary payment-failure exits">
+              <div style="width:23.7%; background:var(--brand);"></div>
+              <div style="width:76.3%; background:#cbd5e1;"></div>
+            </div>
+            <h3>Involuntary Payment Exits</h3>
+            <p>Nearly 1 in 4 exits is a failed renewal (card or UPI AutoPay)—fix the payment, not coupons.</p>
+          </div>
+        </div>
+
+        <div class="target-strip">
+          <div>
+            <strong>Target Customer:</strong> OTT Growth, Retention &amp; Payments teams at Indian &amp; APAC platforms
+          </div>
+          <span class="badge b-blue">Netflix India · JioHotstar · SonyLIV · ZEE5</span>
+        </div>
+
+        <div class="footer-line">
+          <span>Modeled on 10,000 India/APAC accounts (calibrated dataset)</span>
+          <span>India &amp; Asia-Pacific OTT Focus</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 3: HOW WE SOLVE THIS PROBLEM (SIMPLE, NO TECH JARGON) -->
+      <section class="slide" data-note="Explain how KeepLoop solves the problem simply: analyze user data, spot why they are leaving, and offer specific discounts and tailored plans—without listing specific plans or pricing.">
+        <div class="slide-top">
+          <span class="eyebrow">How We Solve It</span>
+          <span class="slide-num-pill">3 / 7</span>
+        </div>
+
+        <div>
+          <h2>Specific Discounts &amp; Plans Based on User Data</h2>
+          <p class="subline">Instead of one-size-fits-all offers, KeepLoop analyzes user data to pick the right response.</p>
+        </div>
+
+        <div class="solution-grid">
+          <div class="sol-card" style="border-color:#bfdbfe; background:var(--blue-soft);">
+            <div class="sol-num" style="background:var(--blue);">1</div>
+            <h3>Analyze User Data</h3>
+            <p>Looks at each subscriber's viewing habits, tenure, and renewal status before they cancel.</p>
+          </div>
+
+          <div class="sol-card" style="border-color:#ddd6fe; background:var(--purple-soft);">
+            <div class="sol-num" style="background:var(--purple);">2</div>
+            <h3>Spot the Real Reason</h3>
+            <p>Separates price-sensitive subscribers from short breaks or payment hiccups—so offers only go where they work.</p>
+          </div>
+
+          <div class="sol-card" style="border-color:#a7f3d0; background:var(--green-soft);">
+            <div class="sol-num" style="background:var(--green);">3</div>
+            <h3>Targeted Discounts &amp; Plans</h3>
+            <p>Gives each user specific discounts or recommended plans based on our analysis of their data.</p>
+          </div>
+        </div>
+
+        <div class="promise-strip">
+          <span>Driven by user data</span>
+          <span>Specific discounts &amp; plans</span>
+          <span>No flat one-size-fits-all offers</span>
+        </div>
+
+        <div class="footer-line">
+          <span>Honest, personalized choices that protect both the user and platform revenue</span>
+          <span>Data-Driven Retention</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 4: USER JOURNEY (BUSINESS CUSTOMER) -->
+      <section class="slide" data-note="Walk through the journey of a streaming business using KeepLoop: 1. Insert or upload their subscriber data into KeepLoop, 2. Analyze subscriber data to spot churn risk, 3. Recommend specific discounts or plans while the business reviews and makes the final call, 4. Track subscribers kept and revenue saved.">
+        <div class="slide-top">
+          <span class="eyebrow">User Journey · Streaming Business</span>
+          <span class="slide-num-pill">4 / 7</span>
+        </div>
+
+        <div>
+          <h2>How an OTT Business Uses KeepLoop</h2>
+          <p class="subline">Four simple steps from adding subscriber data to keeping more paying users.</p>
+        </div>
+
+        <div class="grid-4">
+          <div class="card">
+            <span class="badge b-blue">Step 1 · Add Data</span>
+            <h3>Insert Subscriber Data</h3>
+            <p>The streaming team uploads or enters their subscriber data into KeepLoop.</p>
+          </div>
+
+          <div class="card">
+            <span class="badge b-purple">Step 2 · Analyze</span>
+            <h3>Spot Who May Leave</h3>
+            <p>KeepLoop reviews viewing habits and payment status to find who is at risk and why.</p>
+          </div>
+
+          <div class="card">
+            <span class="badge b-green">Step 3 · Recommend</span>
+            <h3>Recommend Discounts &amp; Plans</h3>
+            <p>Suggests what discount or plan to offer—the business reviews and makes the final call.</p>
+          </div>
+
+          <div class="card">
+            <span class="badge b-amber">Step 4 · Measure</span>
+            <h3>Track Revenue Saved</h3>
+            <p>The business sees fewer cancellations and tracks money saved in one dashboard.</p>
+          </div>
+        </div>
+
+        <div class="promise-strip">
+          <span>Final call stays with your team</span>
+          <span>Works with your existing user data</span>
+          <span>Clear revenue impact</span>
+        </div>
+
+        <div class="footer-line">
+          <span>Built for Growth, Retention, and Payments teams at streaming platforms</span>
+          <span>B2B Customer Journey</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 5: MARKET SIZE & POTENTIAL REVENUE -->
+      <section class="slide" data-note="Explain Market Size (148.2M active paid India OTT subscriptions) and show our Potential Revenue using a concrete JioHotstar assumption example: JioHotstar has 250M paid subs with 35% direct (~87.5M). At an assumed fee of ₹1 per direct user per year, KeepLoop earns ₹8.75 Cr/year from 1 client—while saving JioHotstar ~₹78 Cr/yr if churn drops by just 1% (~9x ROI). With 3–4 major OTTs, that scales to ₹25–35 Cr/yr.">
+        <div class="slide-top">
+          <span class="eyebrow">Product Offering · Market Size &amp; Potential Revenue</span>
+          <span class="slide-num-pill">5 / 7</span>
+        </div>
+
+        <div>
+          <h2>Large Market — Potential Revenue Example (JioHotstar)</h2>
+          <p class="subline">Even a tiny fee per subscriber creates strong recurring revenue for KeepLoop and ~9&times; ROI for the OTT.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="market-panel">
+            <div>
+              <span class="badge b-blue">Market Size (India OTT)</span>
+              <div class="big-metric" style="color:var(--blue);">148.2M</div>
+              <h3 style="margin:0 0 6px;">Active Paid OTT Subscriptions in India</h3>
+              <p style="margin:0; color:var(--muted); font-size:14px;">Across 601.2M digital video viewers and 129.2M Connected TV users—plus marquee platforms like JioHotstar (250M paid subs).</p>
+            </div>
+            <div class="stat-row">
+              <span>Target Market</span>
+              <strong>Indian &amp; APAC OTT Platforms</strong>
+            </div>
+          </div>
+
+          <div class="highlight-panel">
+            <div>
+              <span class="badge b-green">Assumption Example · JioHotstar</span>
+              <div class="big-metric" style="color:var(--green);">₹8.75 Cr / yr</div>
+              <h3 style="margin:0 0 6px;">Potential Revenue From 1 Client (₹1 / direct user / yr)</h3>
+              <p style="margin:0; color:var(--muted); font-size:14px;">JioHotstar has ~87.5M direct users (35% of 250M). At ₹1/user/yr, KeepLoop earns ₹8.75 Cr/yr while saving JioHotstar ~₹78 Cr/yr on a 1% churn cut.</p>
+            </div>
+            <div class="stat-row">
+              <span>Scale With 3–4 Major OTTs</span>
+              <strong>₹25 – ₹35 Cr / yr Potential</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-line">
+          <span>Ormax 2025 · JioHotstar 250M base (35% direct) · ₹1/user/yr is an illustrative pricing assumption</span>
+          <span>B2B SaaS Revenue Model</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 6: TEAM COMPOSITION -->
+      <section class="slide" data-note="Introduce the 4 team members and their tracks: Melvin and Sarang on Research, Shafi and Naman on Frontend & Prototype.">
+        <div class="slide-top">
+          <span class="eyebrow">Team Composition</span>
+          <span class="slide-num-pill">6 / 7</span>
+        </div>
+
+        <div>
+          <h2>Meet the Team</h2>
+          <p class="subline">Four members divided cleanly across Research and Frontend &amp; Prototype.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <span class="badge b-blue">Research Track</span>
+            <h3>Melvin</h3>
+            <p>India OTT market sizing, unit benchmarks &amp; payment rules</p>
+          </div>
+          <div class="card">
+            <span class="badge b-blue">Research Track</span>
+            <h3>Sarang</h3>
+            <p>Competitor landscape, churn drivers &amp; retention rules</p>
+          </div>
+          <div class="card">
+            <span class="badge b-green">Frontend &amp; Prototype Track</span>
+            <h3>Shafi</h3>
+            <p>Dashboard layout, decision flow &amp; prototype UI</p>
+          </div>
+          <div class="card">
+            <span class="badge b-green">Frontend &amp; Prototype Track</span>
+            <h3>Naman</h3>
+            <p>Business user journeys, offer screens &amp; UI polish</p>
+          </div>
+        </div>
+
+        <div class="footer-line">
+          <span>KeepLoop · Team Composition</span>
+          <span>Research + Frontend &amp; Prototype</span>
+        </div>
+      </section>
+
+      <!-- SLIDE 7: CURRENT STATUS & PROGRESS -->
+      <section class="slide" data-note="Close cleanly with our current progress: Research and Frontend Prototype are completed, Backend Engine is in progress, and next we will build the Recommendation System.">
+        <div class="slide-top">
+          <span class="eyebrow">Current Status &amp; Progress</span>
+          <span class="slide-num-pill">7 / 7</span>
+        </div>
+
+        <div>
+          <h2>Where We Are Today</h2>
+          <p class="subline">Research and frontend prototype are complete — backend is in progress, and next we will build the recommendation system.</p>
+        </div>
+
+        <div class="status-banner">
+          <div class="status-box status-done">
+            <span class="badge b-green">Completed</span>
+            <strong>Research &amp; Rules</strong>
+            <span>India OTT market &amp; user journeys defined</span>
+          </div>
+
+          <div class="status-box status-done">
+            <span class="badge b-green">Completed</span>
+            <strong>Frontend Prototype</strong>
+            <span>Interactive dashboard &amp; offer screens ready</span>
+          </div>
+
+          <div class="status-box status-wip">
+            <span class="badge b-amber">In Progress</span>
+            <strong>Backend Engine</strong>
+            <span>Currently building live backend logic</span>
+          </div>
+
+          <div class="status-box status-next">
+            <span class="badge b-blue">Up Next</span>
+            <strong>Recommendation System</strong>
+            <span>Next we will build the recommendation system</span>
+          </div>
+        </div>
+
+        <div class="promise-strip">
+          <span>2 Stages Completed</span>
+          <span>1 Stage In Progress</span>
+          <span>Next: Recommendation System</span>
+        </div>
+
+        <div class="footer-line">
+          <span>KeepLoop · Thank You</span>
+          <span>Keys: ← / → Navigate · N Notes · F Fullscreen</span>
+        </div>
+      </section>
+    </main>
+
+    <aside id="notes-panel" class="notes-panel hidden" aria-live="polite">
+      <strong>Note:</strong>
+      <span id="notes-text"></span>
+    </aside>
+  </div>
+
+  <script>
+    const slides = Array.from(document.querySelectorAll('.slide'));
+    const dotsEl = document.getElementById('slide-dots');
+    const counterEl = document.getElementById('slide-counter');
+    const notesPanel = document.getElementById('notes-panel');
+    const notesText = document.getElementById('notes-text');
+    const btnPrev = document.getElementById('btn-prev');
+    const btnNext = document.getElementById('btn-next');
+    const btnNotes = document.getElementById('btn-notes');
+    const btnFullscreen = document.getElementById('btn-fullscreen');
+
+    let current = 0;
+
+    function buildDots() {
+      dotsEl.innerHTML = '';
+      slides.forEach((_, idx) => {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'dot' + (idx === current ? ' active' : '');
+        dot.setAttribute('aria-label', `Go to slide ${idx + 1}`);
+        dot.addEventListener('click', () => goTo(idx));
+        dotsEl.appendChild(dot);
+      });
+    }
+
+    function goTo(index) {
+      current = Math.max(0, Math.min(slides.length - 1, index));
+      slides.forEach((s, i) => s.classList.toggle('active', i === current));
+      Array.from(dotsEl.children).forEach((d, i) => d.classList.toggle('active', i === current));
+      counterEl.textContent = `${current + 1} / ${slides.length}`;
+      btnPrev.disabled = current === 0;
+      btnNext.disabled = current === slides.length - 1;
+      notesText.textContent = slides[current].dataset.note || '';
+    }
+
+    function toggleNotes() {
+      const hidden = notesPanel.classList.toggle('hidden');
+      btnNotes.classList.toggle('active', !hidden);
+    }
+
+    btnPrev.addEventListener('click', () => goTo(current - 1));
+    btnNext.addEventListener('click', () => goTo(current + 1));
+    btnNotes.addEventListener('click', toggleNotes);
+
+    btnFullscreen.addEventListener('click', () => {
+      if (!document.fullscreenElement) {
+        document.documentElement.requestFullscreen?.();
+      } else {
+        document.exitFullscreen?.();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === ' ') {
+        e.preventDefault();
+        goTo(current + 1);
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        goTo(current - 1);
+      } else if (e.key.toLowerCase() === 'n') {
+        toggleNotes();
+      } else if (e.key.toLowerCase() === 'f' || e.key.toLowerCase() === 'p') {
+        if (!document.fullscreenElement) {
+          document.documentElement.requestFullscreen?.();
+        } else {
+          document.exitFullscreen?.();
+        }
+      }
+    });
+
+    buildDots();
+    goTo(0);
+  </script>
+</body>
+</html>
