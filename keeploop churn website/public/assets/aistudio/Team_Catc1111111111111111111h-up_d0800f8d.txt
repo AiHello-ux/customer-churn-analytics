@@ -1,0 +1,264 @@
+# Team Catch-up
+
+  Meeting started: Dec 10, 2026, 1:01 PM
+  Duration: 30 minutes
+  Participants: Diwakar Sharma, Naman Choudhary
+
+  [View original transcript](https://app.tactiq.io/api/2/u/m/r/WBlcK077p6O8mTQCaqzM?o=txt)
+
+    
+
+  
+
+  
+    ## Highlights
+
+    > 12:08 Diwakar Sharma: No, I don't care about Indian apps in India, which is the biggest Ott platform. Okay, but please do make sure you can depend number that's very important.
+> 16:56 Diwakar Sharma: Okay, so first I see some sort of a overall summary. Clear the number of subscribers. This is the cancel rate. This is revenue address, profit, gain blah, blah, blah, okay, then some sort of a plot. Okay, then what? What else do I see? So, now this is the important thing.
+> 17:24 Diwakar Sharma: Why is the score important for me?
+> 23:30 Diwakar Sharma: You will have only five minutes, so you, it needs to be very, you know, trim, and proper. Okay. I think. See, the idea is anyway, is good, and you're on the right track. Uh, what I would suggest is, since tomorrow is the submission, and you would most likely be asked to make a presentation tomorrow. So, plan for something which has very limited material.
+> 24:16 Diwakar Sharma: I'm not talking, I'm talking about tomorrow, I'm.
+> 25:20 Diwakar Sharma: Right? When is your? Summation tomorrow.
+> 27:20 Diwakar Sharma: that's light one slide. What is the market size and what is the likely Revenue? That's important. Slide 3. Who you guys are, right? So? Give your pictures. What role you guys are playing? That's light three.
+> 30:11 Diwakar Sharma: All right, we have no other questions, and I think you can close, right? Right then? Okay, guys. Let's have a look at the properly created page document tomorrow, right. Work on that. All right. Thanks guys.
+
+  ## Transcript
+
+  00:00 Diwakar Sharma: What up everyone guys, how are you?
+00:04 Naman Choudhary: No, yeah.
+00:13 Diwakar Sharma: All four are back. Good.
+00:14 Naman Choudhary: I'm feeling better Friday to yesterday. I was a bit sick. I couldn't speak much.
+00:18 Diwakar Sharma: How are you feeling now?
+00:24 Naman Choudhary: So today, I'm fine. My throat is better.
+00:27 Diwakar Sharma: Okay, yeah, I can see your team being very happy today.
+00:29 Naman Choudhary: Yeah.
+00:31 Diwakar Sharma: The guys were really missing you.
+00:32 Naman Choudhary: Yes.
+00:35 Diwakar Sharma: Okay, good, good, good. Glad you're back. All right, what's the plan? What's the agenda for today?
+00:41 Naman Choudhary: Yeah, and we're starting. I mean, start with this desk right again, the business. You have to share the screen click. Is there no?
+00:52 Diwakar Sharma: Okay.
+01:01 Naman Choudhary: Okay here. Just first do this. Yeah, do it.
+01:07 Naman Choudhary: Hi everyone, this is an automated message to let you know my Tactiq extension: https://tactiq.io/r/transcribing is transcribing this meeting for me so I can give my full attention to you. Hi everyone, this is an automated message to let you know my Tactiq extension: https://tactiq.io/r/transcribing is transcribing this meeting for me so I can give my full attention to you.
+01:10 Naman Choudhary: Need to add the images, but I changed the rest. So? Here I change the title to left after watching their liked show, so it's more direct. And no need to give discounts to everyone. Then, this is the same. This is the same.
+01:34 Diwakar Sharma: See when? No, no, go back to your go back. That slide that had the 3.2% number?
+01:40 Naman Choudhary: Yes, okay, oh yes, so this, it's still there. Yeah.
+01:44 Diwakar Sharma: Yeah, no, this is fine. I think this is the like, the main selling. This will be questioned as soon as you show something like this. People will ask
+01:51 Naman Choudhary: Yes, sir. Yes, the question is the algorithm we have? The thing is, if someone
+01:53 Diwakar Sharma: you. Where did you get this 3.2?
+01:59 Naman Choudhary: is price pressure? Yes. And that's where the algorithm resource key for one of our test data.
+02:06 Diwakar Sharma: No, it cannot come from a test data. It cannot come. come from actual empirical result. Somebody should have said. That in real life, it is only 3.2% people. Who need a discount, others don't.
+02:20 Naman Choudhary: Yes, certainly clear. Are you asking the exact article from where that person
+02:21 Diwakar Sharma: It cannot come from a simulation.
+02:29 Naman Choudhary: has put this thing?
+02:30 Diwakar Sharma: Yeah.
+02:30 Naman Choudhary: Okay, so I'll I'll give you the links. Uh, okay, we didn't understand the question. Yeah, the thing is, this is, uh, we are showing how our product works from what we discovered from our product, from what we got the data? from, we should be explaining that right.
+02:50 Diwakar Sharma: No, this is real life. Your product would be wrong. You product could?
+02:52 Naman Choudhary: Yes, I understand, yes.
+02:55 Diwakar Sharma: costly, underestimating the number.
+02:56 Naman Choudhary: Yes, again, if if you have an actual data to backup, we can give a different number for it. But again, like?
+03:02 Diwakar Sharma: What is the number you need to give? You cannot put any number over here.
+03:06 Naman Choudhary: Yes, yeah, it can change. Yes, depending on which data we use, the number
+03:07 Diwakar Sharma: When you say it, only 3.2% need discount. I, you need to be able to substantiate it.
+03:17 Naman Choudhary: changes right. For example, if you're taking a database from your star or from Netflix. So, from some other source, the number will change via.
+03:25 Diwakar Sharma: That's fine. That's fine. Put it in the put.
+03:29 Naman Choudhary: We are giving this number based on our based on.
+03:31 Diwakar Sharma: for so, and so that's totally fine.
+03:47 Naman Choudhary: Yeah, we'll add the sauce.
+03:49 Diwakar Sharma: Okay, it cannot. It cannot come from a synthetic data.
+03:52 Naman Choudhary: Yes, yes, it was from the real data. I will put the links, yeah, so it's more appropriate here.
+03:59 Diwakar Sharma: So somebody has actually looked at actual. Churn cases are about to be turn cases. And figured out that only 3.2 needed a discount.
+04:10 Naman Choudhary: Yes, sir. Yes, sir.
+04:13 Diwakar Sharma: The art is amazing. Okay, fine. But I mean, be ready to be challenged on this number. This is a very strong assertion.
+04:24 Naman Choudhary: Is the the main reason about this right is, like, okay, if someone is peer pressured, like price? Things doesn't mean that they're gonna be 100, they they actually will need.
+04:36 Diwakar Sharma: I'm not asking you. I'm not asking for a reason why this number is whatever. asking for this number itself. The reason is secondary. Why it is 3.2 a secondary. First, you have to tell me that it is 3.2. That story building we can do later on.
+04:55 Naman Choudhary: Okay, sir, yes.
+04:56 Diwakar Sharma: All those other stories, right? You're trying to basically justify an answer, but this is real life answer, so this has to be Rock Solid. Okay, so we no need to keep discount so everyone fine then.
+05:09 Naman Choudhary: For the potential Revenue we are, we are assuming one rupees per direct user. And for which we used jio hotstars, direct users data.
+05:25 Diwakar Sharma: Potential revenue from one client is one rupee per year, one rupee.
+05:30 Naman Choudhary: No, yes. Service, service guard. So, for example, geoposta.
+05:39 Diwakar Sharma: Where it is. 1 rupee come from.
+05:41 Naman Choudhary: 87.5 million.
+05:43 Diwakar Sharma: Where did this 1 rupee come from?
+05:46 Naman Choudhary: That's we. We decided for our Revenue.
+05:49 Diwakar Sharma: No, you can't just. You can't assume anything this has to come from real life. When you say potential Revenue based on what?
+05:57 Naman Choudhary: But this is the potential revenue of our our product, our product. Yes, it's for our product. We are saying that it's one, not for them, saving it right. It's not for the New York Street.
+06:08 Diwakar Sharma: Well, Uganda say it is 1 rupee per direct user. It has to come from somewhere. What is the source of this 1 rupee?
+06:14 Naman Choudhary: No San Jose Ví.
+06:21 Diwakar Sharma: Ah, okay, this is the okay, you are charging one rupee per okay.
+06:23 Naman Choudhary: Yeah. Uses. We gonna be having this much revenge, the potential revenue. That's what we are conveying here.
+06:46 Diwakar Sharma: I mean, this works if jio is losing way above 8.75 crores every year. Right. Do we know how much they are losing?
+06:58 Naman Choudhary: This is just for potential remember, but did you add? Should be higher than what is being paid to us, right? So, it's not compared
+07:13 Diwakar Sharma: Do you give you one rupee per user?
+07:17 Naman Choudhary: there. Yeah.
+07:24 Diwakar Sharma: And generally speaking, these guys expect a 10x. Benefit.
+07:28 Naman Choudhary: It starts from around 30 million. Yeah.
+07:36 Diwakar Sharma: 430 million.
+07:37 Naman Choudhary: Yeah, 30 million. They are losing a losing starting number, is that it can be increased as? As much. Uh, according to the app, how? Is show to the user?
+07:51 Diwakar Sharma: No, no, what is the base case without the app? How much are they losing every year, 30 million?
+07:55 Naman Choudhary: It's a minimum is 13 million, according to the Google's data about geogster has given.
+08:04 Diwakar Sharma: Okay, so once again you have to substantiate it. But let's assume they're losing 30 million?
+08:08 Naman Choudhary: Okay, so.
+08:09 Diwakar Sharma: And you were saying that?
+08:11 Naman Choudhary: For a year.
+08:11 Diwakar Sharma: This 30 million, you will basically reduce it.
+08:15 Naman Choudhary: Yes, for the cost of 8.75. Uh, will retain one percent of person right now.
+08:18 Diwakar Sharma: Yeah, whatever. So, from 30 million, it will go down to how much. One person. So, from 30 million, you retain 1%, so basically, they have same. Some 30 lakh rupees, right?
+08:37 Naman Choudhary: Not, not from 30 million 130 million, losing right 1% of 1% of all users.
+08:42 Diwakar Sharma: So, that's what you're saying. No, you will basically reduce the churn by 1%.
+08:48 Naman Choudhary: So it will be we, it will be in this sense is 8.7 million. Okay, no, this is only 8.7.5 million is their total users. Yeah, I mean, have we used them? So we'll churn one percent of the users, and they'll save whatever the subscription fees. Of those 1% users.
+09:08 Diwakar Sharma: Then, what was a 30 million? Was it users, or was it in rupees?
+09:13 Naman Choudhary: A useless, right?
+09:18 Diwakar Sharma: How can how can somebody have a churn rate of 30 million users out of a total of 90 million? You're saying one third people churn every year?
+09:24 Naman Choudhary: So? Yes, sir. So, according to the data here, it says, geoster reached level 500 million monthly active users. So, around 30 million minimum are the users there in their or they say the word? No, no, they're losing 30 million users.
+09:49 Diwakar Sharma: Then this. What is this 87.5 then?
+09:55 Naman Choudhary: It must be wrong, I guess. We'll change this song.
+10:00 Diwakar Sharma: Guys, you have to be very clear on the numbers, right? This is where you will be questioned. You can't just plug in anything.
+10:07 Naman Choudhary: So that I think it's that because of direct users.
+10:11 Diwakar Sharma: So 80, you're saying it is 35 percent of 250 million. What is 250 million? Invite, 35%. But I know your teammate was saying it is 500 million. Lord has become 87.5 million.
+10:41 Naman Choudhary: So, I'll have to look into the values I'll change this.
+10:51 Diwakar Sharma: Okay. Sorry, just just go back, go back.
+10:53 Naman Choudhary: Then just separate the email.
+10:58 Diwakar Sharma: So the market size of India Ott is 148 150 million. And out of 150, 500 are, what is this? How can jio hotstar have more people than the total number of? Pair Ott subscriptions.
+11:14 Naman Choudhary: Is wrong. I don't think it's 500 million. How is it exactly? That's 500 million
+11:15 Diwakar Sharma: Your author is not that way.
+11:21 Naman Choudhary: actor users, so we'll just look into the values that's one of the data we should actually check it first. Okay, we can't wait. We are not verifying that right now bothers your story. He's given differences.
+11:38 Diwakar Sharma: Yeah, that seems a lot, right? So by this, jio heart's heartster basic has a 50 market share. Really?
+11:44 Naman Choudhary: The data and the specific is not updated accurately, so we'll update this. Immediately as possible, so.
+11:54 Diwakar Sharma: Which is the biggest Ott platform in India?
+11:54 Naman Choudhary: Sir yourself, no?
+12:00 Diwakar Sharma: Which is the biggest Ott platform in India?
+12:04 Naman Choudhary: If you say Indian apps, it's geode stuff, uh. But
+12:08 Diwakar Sharma: No, I don't care about Indian apps in India, which is the biggest Ott platform. Okay, but please do make sure you can depend number that's very important.
+12:20 Naman Choudhary: Because of the price Geode star. Comes first. Yeah. Then the main exporting events are also in IPL, so they have IPL 11 movies and also. Yeah, make sure your star part with the URL part in 3.2. Yes, they they provide
+12:45 Diwakar Sharma: Okay, so you start with what your app is about. You explain what it'll do fine. This is about the revenue. Check the numbers. Give me a user Journey. Give me an example of a typical interaction.
+13:02 Naman Choudhary: spot who will leave. Then we recommend discounts and, and we say.
+13:11 Diwakar Sharma: No, this is not a user.
+13:14 Naman Choudhary: Make sure.
+13:14 Diwakar Sharma: A user journey is where a very specific question is answered. That is a user Journey. This is like a very high level thing. Obviously, they have to give you the data. And why should I need to understand how you do it? No, this is the how God that's not a user Journal?
+13:30 Naman Choudhary: Yes, yeah, once they give provide the data.
+13:33 Diwakar Sharma: No, no, no, no, no, this is not a what a? I am the head of subscriptions, or maybe I am the head of. Add your hotstar.
+13:46 Naman Choudhary: Yes.
+13:47 Diwakar Sharma: When I login into your app?
+13:50 Naman Choudhary: Yes.
+13:50 Diwakar Sharma: What do I see and what kind of queries can I ask that is a user J?
+13:55 Naman Choudhary: What can you see what kind of Curtis that is this?
+13:59 Diwakar Sharma: That is not. How, how is this why should of how should a head of retention be entering data?
+14:02 Naman Choudhary: Okay, the screen was okay. You have to show the login first, right? When their when their team uses a website, they first go through the upload button where they upload the CSV file and then the dashboard shows up. We didn't add the login page because. Were confused on how the home page everything should look like, so we were very confused on that path, so we thought to just do the direct track and stuff, and then show you sir how it looks, and then.
+14:52 Naman Choudhary: I guess stuck on that part, so we need some support with that. How can we continue the home page, how it should look? The home Pizza.
+15:05 Diwakar Sharma: My homepage, you mean like the? Uh, initial dashboard screen.
+15:10 Naman Choudhary: I'm not dashboards like initially when they open the website. How would you look the first thing that they should see, right, should be just a straight login, or straight login, or uh, should be like, explain what we are, what we are, so that
+15:25 Diwakar Sharma: So, I think a user who is logging in already knows what you are.
+15:29 Naman Choudhary: Yeah, yeah, so are you. Should we just put a direct log in and just let them log in based on who, which user it is like a specific?
+15:38 Diwakar Sharma: Yeah, exactly. I mean, you don't need to keep on pinching your product to a
+15:39 Naman Choudhary: Yeah, okay.
+15:42 Diwakar Sharma: user, right? That has already happened. The guy knows who you are, that's why they are using you.
+15:47 Naman Choudhary: Okay, so in that case, we can just reaction okay. In that case, we? just yeah. In that case, there is simply a log in then. The user uploads the database, and then they see this. This is the third part of the user Journey that this is the other two parts we have to add the login, so it's not visible in the screen yet, but the third part you can see here now.
+16:12 Diwakar Sharma: Okay, so then create a user Journey, right? I am. So, what is? This is a journey from for whom? Who are we addressing?
+16:18 Naman Choudhary: Yeah, the person who wants to see the data on the churn that has occurred based on there data base that they have given to us our given access for the algorithm to see through.
+16:32 Diwakar Sharma: Okay, so I am the person responsible for churn management. I login and I see this.
+16:38 Naman Choudhary: There's a you see the upload button here and then after uploading you.
+16:39 Diwakar Sharma: Why do I care about the upload button? Man, that is something a team member will be doing for me. Now, why do I care about that?
+16:45 Naman Choudhary: Yeah, then this is the first thing that they see if the team member is turned already. Yes, sir.
+16:50 Diwakar Sharma: Okay, fine, so assume that upload thing has been taken care of. That's like a very mechanical thing, so let's not worry about it.
+16:54 Naman Choudhary: Yes.
+16:56 Diwakar Sharma: Okay, so first I see some sort of a overall summary. Clear the number of subscribers. This is the cancel rate. This is revenue address, profit, gain blah, blah, blah, okay, then some sort of a plot. Okay, then what? What else do I see? So, now this is the important thing.
+17:15 Diwakar Sharma: Where I see. What are the different reasons why people could join?
+17:22 Naman Choudhary: Rml is handling.
+17:24 Diwakar Sharma: Why is the score important for me?
+17:27 Naman Choudhary: Because it tells you. It's for the probability of why the user is running essentially is to give an idea to the person to see.
+17:35 Diwakar Sharma: I understand. See, you have to be very ruthless. In deciding what is it that a user is supposed to see? I have limited attention span. You cannot give me so much information. That I just, you know, phase out.
+17:54 Naman Choudhary: Uh, sir, the leftist, the decision that's that was made on the right is why the
+17:54 Diwakar Sharma: It has to be served that is relevant to me if I am the head of retention management. Why do I care about your score? I don't.
+18:05 Naman Choudhary: Christian was made.
+18:07 Diwakar Sharma: I don't know. I don't care. That is something my data scientist will understand. Why am I as a head of retention required to look at the score?
+18:15 Naman Choudhary: Okay, there are two teams. Okay, okay, sorry. We misunderstood that, so there that case, uh?
+18:23 Diwakar Sharma: Every in every business. There is a decision maker, and then there are others
+18:24 Naman Choudhary: uh?
+18:28 Diwakar Sharma: who support the decision maker, right?
+18:30 Naman Choudhary: Okay, so we actually combine those two teams, so if it's like two different teams, then we have to make two different pages for both teams.
+18:41 Diwakar Sharma: Yeah, that's why you have different user Journeys.
+18:43 Naman Choudhary: Yeah, these. These are the people who, like, okay, for example, for IPL, right.
+18:45 Diwakar Sharma: Okay, so I see the different reasons why people might drop. So, let's say I pick up? Billing, no? I can't do anything about it. How is this sorted? Descending number of accounts. Okay? And then you say, price sensitive, higher tier drops. Okay, let's go over the first one. Repeat counselors promo guardrail. What is this?
+19:17 Naman Choudhary: He served for those guys who just drops early. Like they cancel, and they will eventually come in back in, like 3 days, 3 months later. Maybe there's a new movie same day like they want to change? Yeah, seasonal customers.
+19:37 Diwakar Sharma: So, so what do we do with them?
+19:40 Naman Choudhary: Yeah, we, we, for then they will come back. We don't have to give any of our such first ever.
+19:51 Diwakar Sharma: See. Your recommendation has to come out very clearly. So, this is a category of. Likely turners, right? These are people who have not yet turned your model has. So, just that the mic chunk?
+20:10 Naman Choudhary: Okay.
+20:10 Diwakar Sharma: Right. It is a proactive model. I mean, why do I look at this after the churn has happened, then it does not help me?
+20:27 Naman Choudhary: Yes, I see, you're right, sir. Yeah. Yeah.
+20:31 Diwakar Sharma: Please tell me all of this is happening before the journey went.
+20:41 Naman Choudhary: Makes sense, right?
+20:43 Diwakar Sharma: So, these are people who are going to churn and using your model. Not only you have identified. Who will turn, but also why they are likely to jump?
+20:55 Naman Choudhary: Yes, sir. Yes, sir.
+20:58 Diwakar Sharma: So, you have built such a model, which not only gives the score, but also identifies the reason behind that score.
+21:04 Naman Choudhary: Yes, yes, sir, but I wouldn't say it's too accurate because of the data which we have given the amount of data it's only 70% of 10,000 users, so I would say the model is not that accurate because of the data. Currently.
+21:21 Diwakar Sharma: Fine. So okay, that's a future enhancement fine, so?
+21:24 Naman Choudhary: Okay.
+21:27 Diwakar Sharma: You say that 15% people are likely to churn? And these are guys who are the repeat counselors? Okay, that's understood. Now, what is the recommendation?
+21:40 Naman Choudhary: You know, right, answer, is you now for this?
+21:50 Diwakar Sharma: Load promo coupons and route to standard plan.
+21:56 Naman Choudhary: Yeah, for them, is they going to come back the? We going to promote? Promote even more movies to watch is the recommendation part of these things. This is what?
+22:13 Diwakar Sharma: Okay, and now you are looking.
+22:14 Naman Choudhary: This is it online.
+22:17 Diwakar Sharma: Just stay there. Okay, when you go to the next one slow Discovery. You're saying recommended action is surface. Personalized titles and ml size credit only eligible. What is that supposed to mean?
+22:28 Naman Choudhary: Ethics.
+22:36 Diwakar Sharma: What is show honest terms? What is that thing show? Honest terms on the right side?
+22:50 Naman Choudhary: Yes, sir, I was going.
+22:56 Diwakar Sharma: This. This app has been made by you guys, right? You don't even see what the AI is building.
+23:08 Naman Choudhary: They have two versions may register, I think so. This is the old version, I so. That's why. It's not accurate.
+23:18 Diwakar Sharma: Okay, let me just make sure your final demo. You have the right version ready, right?
+23:23 Naman Choudhary: We can't do it.
+23:24 Diwakar Sharma: Because if people are able to, you know, keep asking these small, small things over here. Your demo will never end.
+23:30 Naman Choudhary: Yeah.
+23:30 Diwakar Sharma: You will have only five minutes, so you, it needs to be very, you know, trim, and proper. Okay. I think. See, the idea is anyway, is good, and you're on the right track. Uh, what I would suggest is, since tomorrow is the submission, and you would most likely be asked to make a presentation tomorrow. So, plan for something which has very limited material.
+23:56 Diwakar Sharma: Right. Don't try to put too much stuff inside. You will never be able to cover all of it.
+24:01 Naman Choudhary: Also, the back end is working in a different direction. No different. The way
+24:01 Diwakar Sharma: And the other person will not be able to retain any of it, right? So keep it simple.
+24:07 Naman Choudhary: the algorithms I am trying to do is kinda different. So, if this is kind of? This is an old version of it that we made, so this, so that's the thing.
+24:16 Diwakar Sharma: I'm not talking, I'm talking about tomorrow, I'm.
+24:18 Naman Choudhary: Yeah, okay, so, but there is a newer one that has, like, more concise of this version.
+24:25 Diwakar Sharma: It is version independent. I'm talking about the overall guideline and what you
+24:28 Naman Choudhary: Yes. Yeah.
+24:30 Diwakar Sharma: should be doing right.
+24:32 Naman Choudhary: Melissa.
+24:32 Diwakar Sharma: To keep something very simple. Have limited inputs or items to share with the? Viewer.
+24:40 Naman Choudhary: Yeah.
+24:40 Diwakar Sharma: Right. Focus on the core problem. Talk about how your app is going to help the user. And the benefit that it would bring in. And then give examples of one or two user Journeys.
+24:52 Naman Choudhary: Yeah.
+24:56 Diwakar Sharma: That's. Don't get into the details. Not by yourself, at least if somebody asks, and obviously you have no choice but to go into it. But by yourself, there is no reason to start talking about your score and what not. That is secondary. In in a five minute pitch, you will not have the time.
+25:18 Naman Choudhary: I.
+25:20 Diwakar Sharma: Right? When is your? Summation tomorrow.
+25:35 Naman Choudhary: And sir, asked about the whole progress, and we said that we have to talk with the workers there about the algorithm and the dashboard, and how it looks the login page. And he said that, okay, ask, ask, which sir, and confirm everything. And you can continue improving your prototype. Yeah, he also is saying that make text and more visual, yeah, make it more. Recommendations of what all visuals can we show. Like, we are not able to, like, understand what we should show it.
+26:18 Naman Choudhary: So, should we have two different dashboards, or should we only keep one dashboard where we only show the recommendations and not all the scoring parts? Because we have two teams, right? So, as? If you are having two teams, we have to do a technical part of the tab. And yeah, this is for the main chain manager, right? Yes, sir.
+26:36 Diwakar Sharma: See, finally speaking the way you guys are creating this. I don't think so, you even need to have a demo. All in to talk about is the functionality, which means you can just have slides.
+26:49 Naman Choudhary: Yeah.
+26:51 Diwakar Sharma: You can keep your app running in the background if somebody really wants to look at it. You can create it otherwise. What you need to focus on is slide.
+26:55 Naman Choudhary: Yeah.
+26:59 Diwakar Sharma: It is a problem.
+27:00 Naman Choudhary: Yes.
+27:01 Diwakar Sharma: On the same slide. This is how our our app is going to answer that problem.
+27:06 Naman Choudhary: Yeah.
+27:07 Diwakar Sharma: That is line one. Very high level, but having the numbers which you can substantiate, right? Please don't assume numbers.
+27:13 Naman Choudhary: December.
+27:14 Diwakar Sharma: And be ready to. Be ready to really answer, you know, answer them properly, hold them okay, so
+27:15 Naman Choudhary: Elk.
+27:20 Diwakar Sharma: that's light one slide. What is the market size and what is the likely Revenue? That's important. Slide 3. Who you guys are, right? So? Give your pictures. What role you guys are playing? That's light three.
+27:43 Diwakar Sharma: Or you can decide whether you want it to be slightly on the last slide up to you, but there should be at least one slide, which is about the team and what you guys are doing. After that, we immediately launched into a user Journal. So, let's say I, that the head of. Whatever user retention at jio hotstar. Wants to understand what he or she needs to do. To retain upcoming likely churns. So, what is the screen now? Give screenshots of what the person will see.
+28:17 Diwakar Sharma: First, screenshot login. I mean, that's like, very obvious thing, but okay, keep it second screenshots where he base, he or she, basically sees the various summaries. Third screenshot. These are the different types of churns that can happen. And for each. What is the recommended action? Great, because see yours is like, a it's not something that is in very interactive, right? There's not something which is happening. There are no changes which are happening. It's a, it's an answer. It's like a PDF. You can take a printout of this, and that can also be shared.
+28:56 Diwakar Sharma: Right. I mean, all the calculation is happening in the app, I understand, but it's not something which is happening in real time. The the person cannot make changes to it, right? It is what it is.
+29:04 Naman Choudhary: Yeah.
+29:07 Diwakar Sharma: No, I'm saying, even if your app is, it's not about the real-time data
+29:10 Naman Choudhary: Like, the app is not connected to the real-time directory.
+29:20 Diwakar Sharma: collection. It's about some sort of simulation. Does your app have the ability?
+29:23 Naman Choudhary: Okay.
+29:25 Diwakar Sharma: To make changes on the Fly. It does not right, right? No, it just takes a static data, runs a code on it, and gives the result that's.
+29:35 Naman Choudhary: Yeah, yes.
+29:38 Diwakar Sharma: So, then why do you need a demo? Whatever is there? You can just put on screenshot.
+29:43 Naman Choudhary: Yes, sir.
+29:44 Diwakar Sharma: It will be as effective and, and with screenshot, you can actually control what you want to put there.
+29:51 Naman Choudhary: Okay.
+29:53 Diwakar Sharma: I think, yeah, that should be good enough. Okay, anything else?
+30:08 Naman Choudhary: Yeah, okay, sir, so we'll first okay.
+30:11 Diwakar Sharma: All right, we have no other questions, and I think you can close, right? Right then? Okay, guys. Let's have a look at the properly created page document tomorrow, right. Work on that. All right. Thanks guys.
+30:38 Naman Choudhary: Thank you, sir.
+  

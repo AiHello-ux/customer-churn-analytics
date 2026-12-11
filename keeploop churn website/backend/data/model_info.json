@@ -1,0 +1,43 @@
+{
+  "metrics": {
+    "roc_auc": 0.9651,
+    "accuracy": 0.8888,
+    "brier_score": 0.0751,
+    "test_rows": 1250,
+    "train_rows": 3750,
+    "base_churn_rate": 0.503,
+    "model": "Logistic Regression (scaled numeric + one-hot categorical)",
+    "target": "churned (1 = churned, 0 = retained)",
+    "trained_at": "2026-12-09T03:19:34+00:00"
+  },
+  "numeric_features": [
+    "watch_hours",
+    "last_login_days",
+    "monthly_fee",
+    "number_of_profiles",
+    "avg_watch_time_per_day",
+    "age"
+  ],
+  "categorical_features": [
+    "subscription_type",
+    "payment_method",
+    "device",
+    "region",
+    "favorite_genre",
+    "gender"
+  ],
+  "features": [
+    "watch_hours",
+    "last_login_days",
+    "monthly_fee",
+    "number_of_profiles",
+    "avg_watch_time_per_day",
+    "age",
+    "subscription_type",
+    "payment_method",
+    "device",
+    "region",
+    "favorite_genre",
+    "gender"
+  ]
+}
