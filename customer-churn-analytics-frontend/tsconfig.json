@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "experimentalDecorators": true,
+    "useDefineForClassFields": false,
+    "module": "ESNext",
+    "types": ["node", "vite/client"],
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "allowJs": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "@/*": ["./keeploop-frontend/*"]
+    },
+    "allowImportingTsExtensions": true,
+    "noEmit": true
+  },
+  "include": ["keeploop-frontend/src/**/*"],
+  "exclude": [
+    "keeploop-frontend/dist",
+    "node_modules",
+    "keeploop-frontend/src/components/AnalysisReportPage.tsx",
+    "keeploop-frontend/src/components/HeroSection.tsx",
+    "keeploop-frontend/src/components/InteractiveCohortChart.tsx",
+    "keeploop-frontend/src/components/OverviewPage.tsx",
+    "keeploop-frontend/src/components/ScoreRecommendationsPage.tsx",
+    "keeploop-frontend/src/components/UsersAtRiskPage.tsx"
+  ]
+}

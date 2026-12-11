@@ -1,0 +1,6 @@
+{
+  "name": "KeepLoop",
+  "description": "B2B subscriber retention and offer-recommendation platform for Indian and APAC OTT streaming services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

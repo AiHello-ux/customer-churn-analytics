@@ -1,0 +1,122 @@
+{
+  "metrics": {
+    "model": "random_forest",
+    "candidates": {
+      "logistic_regression": {
+        "roc_auc": 0.9937,
+        "pr_auc": 0.8166,
+        "brier": 0.0094
+      },
+      "random_forest": {
+        "roc_auc": 1.0,
+        "pr_auc": 0.9983,
+        "brier": 0.0044
+      }
+    },
+    "roc_auc": 1.0,
+    "pr_auc": 0.9983,
+    "brier": 0.0044,
+    "threshold": 0.1,
+    "precision_at_threshold": 0.4894,
+    "recall_at_threshold": 1.0,
+    "confusion_at_threshold": {
+      "tn": 2359,
+      "fp": 72,
+      "fn": 0,
+      "tp": 69
+    },
+    "accuracy": 0.9972,
+    "test_rows": 2500,
+    "churn_rate_pct": 2.78,
+    "trained_at": "2026-12-10T05:42:49+00:00"
+  },
+  "numeric_features": [
+    "tenure_days",
+    "plan_age_days",
+    "days_since_last_payment",
+    "days_since_last_device",
+    "days_since_last_watch",
+    "monthly_price",
+    "previous_cancellations",
+    "payment_failures_90d",
+    "extra_member_slots",
+    "number_of_profiles",
+    "signed_in_devices_last_90_days",
+    "watch_minutes_last_30_days",
+    "watch_minutes_previous_30_days",
+    "viewing_sessions_last_30_days",
+    "titles_watched_last_30_days",
+    "ratings_given_last_30_days",
+    "auto_renewal_enabled",
+    "primary_email_verified",
+    "recovery_phone_added",
+    "has_kids_profile",
+    "uses_smart_tv",
+    "autoplay_next_episode"
+  ],
+  "flag_features": [
+    "auto_renewal_enabled",
+    "primary_email_verified",
+    "recovery_phone_added",
+    "has_kids_profile",
+    "uses_smart_tv",
+    "autoplay_next_episode"
+  ],
+  "categorical_features": [
+    "sub_region",
+    "country",
+    "subscription_plan",
+    "billing_channel",
+    "billing_partner",
+    "payment_method",
+    "payment_app_or_card_type",
+    "last_payment_status",
+    "last_payment_failure_reason",
+    "most_used_device",
+    "top_genre_watched",
+    "primary_language"
+  ],
+  "features": [
+    "tenure_days",
+    "plan_age_days",
+    "days_since_last_payment",
+    "days_since_last_device",
+    "days_since_last_watch",
+    "monthly_price",
+    "previous_cancellations",
+    "payment_failures_90d",
+    "extra_member_slots",
+    "number_of_profiles",
+    "signed_in_devices_last_90_days",
+    "watch_minutes_last_30_days",
+    "watch_minutes_previous_30_days",
+    "viewing_sessions_last_30_days",
+    "titles_watched_last_30_days",
+    "ratings_given_last_30_days",
+    "auto_renewal_enabled",
+    "primary_email_verified",
+    "recovery_phone_added",
+    "has_kids_profile",
+    "uses_smart_tv",
+    "autoplay_next_episode",
+    "sub_region",
+    "country",
+    "subscription_plan",
+    "billing_channel",
+    "billing_partner",
+    "payment_method",
+    "payment_app_or_card_type",
+    "last_payment_status",
+    "last_payment_failure_reason",
+    "most_used_device",
+    "top_genre_watched",
+    "primary_language"
+  ],
+  "date_features": {
+    "tenure_days": "Account Created Date",
+    "plan_age_days": "Current Plan Start Date",
+    "days_since_last_payment": "Last Payment Date",
+    "days_since_last_device": "Last Device Active Date",
+    "days_since_last_watch": "Last Watch Date"
+  }
+}
